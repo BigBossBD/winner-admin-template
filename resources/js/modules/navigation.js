@@ -53,6 +53,8 @@ const navigationSections = [
           { key: 'components-overview', label: 'Component Library', href: 'assets/pages/components.html' },
           { key: 'buttons', label: 'Buttons', href: 'assets/pages/components.html#buttons' },
           { key: 'cards', label: 'Cards', href: 'assets/pages/components.html#cards' },
+          { key: 'accordion', label: 'Accordion', href: 'assets/pages/components.html#accordion' },
+          { key: 'tooltip', label: 'Tooltip', href: 'assets/pages/components.html#tooltip' },
           { key: 'breadcrumb', label: 'Breadcrumb', href: 'assets/pages/breadcrumb.html' },
           { key: 'icon-list', label: 'Icon List', href: 'assets/pages/icon-list.html' },
           { key: 'tables', label: 'Tables', href: 'assets/pages/components.html#tables' },
@@ -67,6 +69,8 @@ const navigationSections = [
         icon: 'sliders-horizontal',
         children: [
           { key: 'forms', label: 'Forms', href: 'assets/pages/components.html#forms' },
+          { key: 'multiselect', label: 'Multiselect', href: 'assets/pages/components.html#multiselect' },
+          { key: 'editor', label: 'Text Editor', href: 'assets/pages/components.html#editor' },
           { key: 'datepicker', label: 'Datepicker', href: 'assets/pages/datepicker.html' },
           { key: 'upload', label: 'Drag & Drop Upload', href: 'assets/pages/upload.html' },
         ],

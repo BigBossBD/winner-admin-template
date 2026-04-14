@@ -29,6 +29,10 @@ const componentHashKeys = {
   '#buttons': 'buttons',
   '#cards': 'cards',
   '#forms': 'forms',
+  '#accordion': 'accordion',
+  '#multiselect': 'multiselect',
+  '#editor': 'editor',
+  '#tooltip': 'tooltip',
   '#tables': 'tables',
 };
 

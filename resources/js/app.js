@@ -1,5 +1,6 @@
 import AppTheme from './modules/theme.js';
 import AppUI from './modules/ui.js';
+import AppComponents from './modules/components.js';
 import AppFullscreen from './modules/fullscreen.js';
 import AppCharts from './modules/charts.js';
 import AppModals from './modules/modals.js';
@@ -16,6 +17,7 @@ const initWinnerTam = () => {
   AppTheme.init();
   AppUI.syncSidebarDropdownHeights();
   AppUI.initResize();
+  AppComponents.init();
   AppFullscreen.init();
   AppCharts.init();
   AppModals.init();

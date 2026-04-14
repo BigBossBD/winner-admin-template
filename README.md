@@ -10,7 +10,8 @@ Winner-TAM is now a standalone multi-page admin template built with Tailwind CSS
 - Dark mode powered by `data-theme="dark"`
 - Runtime accent color switching through CSS variables
 - Lucide icon system instead of Font Awesome
-- Custom dropdowns, offcanvas, modals, toasts, uploads, and charts
+- Custom dropdowns, offcanvas, modals, toasts, uploads, charts, and interactive UI widgets
+- Native accordion, multiselect, tooltip, and rich-text editor patterns without extra UI packages
 - Standalone HTML structure that can later be moved into another Laravel project
 
 ## Stack
@@ -48,6 +49,10 @@ Winner-TAM is now a standalone multi-page admin template built with Tailwind CSS
 ### Components And UI
 
 - `assets/pages/components.html` `Component Library`
+- `assets/pages/components.html#accordion` `Accordion`
+- `assets/pages/components.html#multiselect` `Multiselect`
+- `assets/pages/components.html#editor` `Text Editor`
+- `assets/pages/components.html#tooltip` `Tooltip`
 - `assets/pages/breadcrumb.html` `Breadcrumb`
 - `assets/pages/icon-list.html` `Icon List`
 - `assets/pages/alerts.html` `Alerts`
@@ -123,6 +128,7 @@ npm run preview
 │       ├── app.js
 │       └── modules/
 │           ├── charts.js
+│           ├── components.js
 │           ├── fullscreen.js
 │           ├── icons.js
 │           ├── modals.js
@@ -151,6 +157,7 @@ npm run preview
 - `shell.js` renders the shared topbar, sidebar, footer, and settings offcanvas.
 - `navigation.js` builds the grouped sidebar and active states.
 - `ui.js` handles dropdowns, sidebar behavior, submenu heights, and the settings panel.
+- `components.js` powers the native accordion, multiselect, tooltip behaviors, and the lightweight rich-text editor.
 - `modals.js` powers custom modal open and close behavior.
 - `toasts.js` powers SweetAlert-style toasts and flash notifications.
 - `uploads.js` handles drag-and-drop uploads and file previews.
@@ -159,6 +166,7 @@ npm run preview
 ## Notes
 
 - This repository is intentionally a standalone Vite admin template.
+- The newer component demos remain dependency-light so the package stays easier to adapt for marketplace distribution and stricter review requirements.
 - The structure is ready to be moved into any project later through Vite entrypoints and Blade integration.
 
 ## License
