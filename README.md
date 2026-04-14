@@ -1,157 +1,170 @@
-# 🚀 Winner-TAM — Bootstrap 5 Admin Panel
+# Winner-TAM Tailwind Admin Template
 
-A modern, responsive, and fully customizable **Admin Dashboard Template** built using **Bootstrap 5**, clean UI structure, and modular architecture.
+Winner-TAM is now a standalone multi-page admin template built with Tailwind CSS v4, Vite, vanilla JavaScript, and Lucide icons. The original Bootstrap 5 dependency has been removed and the UI has been rebuilt around Tailwind utilities, shared shell rendering, runtime theme tokens, and custom interaction modules.
 
----
+## Highlights
 
-## 🌟 Features
+- Bootstrap-free Tailwind CSS v4 admin template
+- Vite-based development and production build
+- Shared app shell for sidebar, topbar, footer, and settings panel
+- Dark mode powered by `data-theme="dark"`
+- Runtime accent color switching through CSS variables
+- Lucide icon system instead of Font Awesome
+- Custom dropdowns, offcanvas, modals, toasts, uploads, and charts
+- Standalone HTML structure that can later be moved into another Laravel project
 
-* ⚡ Clean & Modern UI Design
-* 📱 Fully Responsive Layout
-* 🌙 Dark Mode Support
-* 🎯 Modular CSS Architecture
-* 📊 Dashboard & Analytics Page
-* 📁 Organized Folder Structure
-* 🔧 Easy Customization
-* 📦 Lightweight & Fast
+## Stack
 
----
+- Tailwind CSS v4
+- Vite
+- Vanilla JavaScript
+- Lucide
 
-## 📂 Project Structure
+## Available Pages
 
-```
-Winner-TAM---Bootstrap5-admin-panel/
-│
-├── index.html
-├── analytics.html
-│
-├── assets/
-│   ├── css/
-│   │   ├── variables.css
-│   │   ├── base.css
-│   │   ├── layout.css
-│   │   ├── components.css
-│   │   ├── offcanvas.css
-│   │   ├── dropdowns.css
-│   │   ├── animations.css
-│   │   └── responsive.css
-│   │
-│   ├── js/
-│   │   ├── main.js
-│   │   ├── theme.js
-│   │   ├── ui.js
-│   │   ├── fullscreen.js
-│   │   └── charts.js
-│   │
-│   ├── img/
-│   │   ├── avatars/
-│   │   └── backgrounds/
-│   │
-│   └── vendor/
-│
-└── pages/
-    ├── users.html
-    ├── settings.html
-    └── components.html
-```
+### Overview
 
----
+- `index.html` `Dashboard`
+- `analytics.html` `Analytics`
 
-## 🛠️ Technologies Used
+### Workspace
 
-* Bootstrap 5
-* HTML5
-* CSS3 (Modular Architecture)
-* JavaScript (Vanilla JS)
-* Font Awesome
+- `assets/pages/profile.html` `Profile`
+- `assets/pages/account-settings.html` `Account Settings`
+- `assets/pages/users.html` `Users`
+- `assets/pages/chat.html` `Chat`
+- `assets/pages/calendar.html` `Calendar`
+- `assets/pages/database.html` `Database`
+- `assets/pages/settings.html` `Workspace Settings`
 
----
+### Page Samples
 
-## 🚀 Getting Started
+- `assets/pages/blank.html` `Blank Page`
+- `assets/pages/invoice.html` `Invoice`
+- `assets/pages/auth/login.html` `Login`
+- `assets/pages/auth/registration.html` `Registration`
+- `assets/pages/errors/404.html` `404`
 
-### 1️⃣ Clone the repository
+### Components And UI
+
+- `assets/pages/components.html` `Component Library`
+- `assets/pages/breadcrumb.html` `Breadcrumb`
+- `assets/pages/icon-list.html` `Icon List`
+- `assets/pages/alerts.html` `Alerts`
+- `assets/pages/datatable.html` `Data Table`
+- `assets/pages/modal.html` `Modals`
+- `assets/pages/datepicker.html` `Datepicker`
+- `assets/pages/upload.html` `Drag And Drop Upload`
+- `assets/pages/flash-message.html` `Flash Message`
+- `assets/pages/sweet-alert.html` `Sweet Alert And Toasts`
+
+## Development
+
+Install dependencies:
 
 ```bash
-git clone https://github.com/your-username/Winner-TAM---Bootstrap5-admin-panel.git
+npm install
 ```
 
-### 2️⃣ Open in browser
+Start the local Vite server:
 
-Simply open `index.html` in your browser.
-
----
-
-## 🌙 Dark Mode
-
-* Toggle dark mode from the UI
-* Saves preference in `localStorage`
-
----
-
-## 📊 Pages Included
-
-* Dashboard (`index.html`)
-* Analytics (`analytics.html`)
-* Users
-* Settings
-* Components
-
----
-
-## 📸 Screenshots
-
-> Add your UI screenshots here
-> Example:
-
-```
-![Dashboard Preview](./assets/img/preview.png)
+```bash
+npm run dev
 ```
 
----
+Create a production build:
 
-## 💡 Customization
+```bash
+npm run build
+```
 
-* Edit colors in `variables.css`
-* Modify layout in `layout.css`
-* Update components in `components.css`
+Preview the production build locally:
 
----
+```bash
+npm run preview
+```
 
-## 📌 Roadmap
+## Project Structure
 
-* [ ] Tailwind CSS version
-* [ ] React / Next.js version
-* [ ] API integration
-* [ ] Authentication pages
+```text
+.
+├── index.html
+├── analytics.html
+├── assets/
+│   └── pages/
+│       ├── account-settings.html
+│       ├── alerts.html
+│       ├── auth/
+│       │   ├── login.html
+│       │   └── registration.html
+│       ├── blank.html
+│       ├── breadcrumb.html
+│       ├── calendar.html
+│       ├── chat.html
+│       ├── components.html
+│       ├── database.html
+│       ├── datatable.html
+│       ├── datepicker.html
+│       ├── errors/
+│       │   └── 404.html
+│       ├── flash-message.html
+│       ├── icon-list.html
+│       ├── invoice.html
+│       ├── modal.html
+│       ├── profile.html
+│       ├── settings.html
+│       ├── sweet-alert.html
+│       ├── upload.html
+│       └── users.html
+├── resources/
+│   ├── css/
+│   │   └── app.css
+│   └── js/
+│       ├── app.js
+│       └── modules/
+│           ├── charts.js
+│           ├── fullscreen.js
+│           ├── icons.js
+│           ├── modals.js
+│           ├── navigation.js
+│           ├── page-context.js
+│           ├── shell.js
+│           ├── theme.js
+│           ├── toasts.js
+│           ├── ui.js
+│           └── uploads.js
+├── package.json
+├── tailwind.config.js
+└── vite.config.js
+```
 
----
+## Theme System
 
-## 🤝 Contributing
+- Tailwind tokens are extended in `tailwind.config.js` from the template CSS variable system.
+- Colors like `--accent`, `--bg`, `--bg-card`, `--text`, and radius/shadow tokens are used across the UI.
+- Dark mode uses `darkMode: ['selector', '[data-theme="dark"]']`.
+- Theme persistence is handled in `resources/js/modules/theme.js`.
+- Accent switching remains runtime-driven, so the template can be moved into another app without recompiling for every color choice.
 
-Contributions are welcome!
+## Interaction Modules
 
-1. Fork the project
-2. Create your feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a Pull Request
+- `shell.js` renders the shared topbar, sidebar, footer, and settings offcanvas.
+- `navigation.js` builds the grouped sidebar and active states.
+- `ui.js` handles dropdowns, sidebar behavior, submenu heights, and the settings panel.
+- `modals.js` powers custom modal open and close behavior.
+- `toasts.js` powers SweetAlert-style toasts and flash notifications.
+- `uploads.js` handles drag-and-drop uploads and file previews.
+- `charts.js` renders the dashboard and analytics chart demos.
 
----
+## Notes
 
-## 📄 License
+- This repository is intentionally a standalone Vite admin template.
+- The structure is ready to be moved into any project later through Vite entrypoints and Blade integration.
 
-This project is licensed under the MIT License.
+## License
 
----
+This project is released under the MIT License. That allows use, modification, redistribution, and commercial use, including reuse inside client projects or marketplace submissions, as long as the copyright notice and license text are kept with the software.
 
-## 👨‍💻 Author
+See [LICENSE](./LICENSE).
 
-
-
----
-
-## ⭐ Support
-
-If you like this project, please ⭐ star the repo and share it!
-
----
+Third-party packages and assets keep their own licenses. If you redistribute the full template, keep the relevant notices for dependencies such as Tailwind CSS, Vite, Lucide, and any external fonts or assets you continue to ship.

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Invoice</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Billing Document</div>
+            <h2>Invoice view ready for client-facing and internal billing flows</h2>
+            <p>Designed as a polished admin invoice layout with billing summary, line items, payment rails, and activity context for Laravel-backed finance modules later.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <button class="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-slate-950"><span class="icon" data-icon="download"></span>Download PDF</button>
+            <button class="inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white backdrop-blur-sm"><span class="icon" data-icon="printer"></span>Print Invoice</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="receipt-text"></span></div><span class="stat-card-badge" style="background:rgba(245,158,11,0.12);color:#d97706;">Due in 3d</span></div><div class="stat-card-value">INV-2048</div><div class="stat-card-label">Invoice Number</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0891b2;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#0891b2;"><span class="icon" data-icon="wallet"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Open</span></div><div class="stat-card-value">$14,860</div><div class="stat-card-label">Total Balance</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#d97706;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="landmark"></span></div><span class="stat-card-badge" style="background:rgba(6,182,212,0.1);color:#0891b2;">Net 15</span></div><div class="stat-card-value">Apr 17</div><div class="stat-card-label">Payment Deadline</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#7c3aed;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(124,58,237,0.12);color:#7c3aed;"><span class="icon" data-icon="badge-check"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Verified</span></div><div class="stat-card-value">Northstar Labs</div><div class="stat-card-label">Billed Client</div></div></div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-8">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Invoice Detail</h5><div class="text-[12px] text-muted">Issued Apr 14, 2026 · Prepared by Winner TAM Finance</div></div>
+            <div class="content-card-body space-y-5">
+              <div class="grid gap-3 lg:grid-cols-2">
+                <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">From</div>
+                  <h3 class="mt-3 font-heading text-[22px] font-extrabold text-text">Winner TAM Studio</h3>
+                  <p class="mt-3 text-[14px] leading-7 text-muted">221 Product Square<br>Dhaka Innovation District<br>support@winner.io</p>
+                </div>
+                <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Bill To</div>
+                  <h3 class="mt-3 font-heading text-[22px] font-extrabold text-text">Northstar Labs</h3>
+                  <p class="mt-3 text-[14px] leading-7 text-muted">Attn: Melissa Carter<br>14 Market Loop, Suite 900<br>finance@northstarlabs.com</p>
+                </div>
+              </div>
+
+              <div class="overflow-x-auto rounded-[22px] border" style="border-color:var(--border);">
+                <table class="data-table">
+                  <thead><tr><th>Service</th><th>Details</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead>
+                  <tbody>
+                    <tr><td class="font-semibold">Admin Template License</td><td>Winner TAM dashboard package and implementation rights</td><td>1</td><td>$4,900.00</td><td class="font-semibold">$4,900.00</td></tr>
+                    <tr><td class="font-semibold">Design Adaptation Sprint</td><td>Tailored page styling, content polish, and UX review</td><td>24 hrs</td><td>$180.00</td><td class="font-semibold">$4,320.00</td></tr>
+                    <tr><td class="font-semibold">Frontend Integration Support</td><td>Vite build integration and component onboarding</td><td>18 hrs</td><td>$175.00</td><td class="font-semibold">$3,150.00</td></tr>
+                    <tr><td class="font-semibold">Documentation Pack</td><td>Template structure notes, usage guide, and component map</td><td>1</td><td>$1,250.00</td><td class="font-semibold">$1,250.00</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="grid gap-3 lg:grid-cols-12">
+                <div class="lg:col-span-7">
+                  <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                    <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Notes</div>
+                    <p class="mt-3 text-[14px] leading-7 text-text">Please reference invoice `INV-2048` on your remittance. This invoice covers the design package, integration support, and delivery preparation for marketplace release. Late payments incur a 1.5% monthly service fee.</p>
+                  </div>
+                </div>
+                <div class="lg:col-span-5">
+                  <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                    <div class="space-y-3 text-sm">
+                      <div class="flex items-center justify-between"><span class="text-muted">Subtotal</span><strong>$13,620.00</strong></div>
+                      <div class="flex items-center justify-between"><span class="text-muted">Tax 5%</span><strong>$681.00</strong></div>
+                      <div class="flex items-center justify-between"><span class="text-muted">Processing</span><strong>$559.00</strong></div>
+                      <div class="border-t pt-3" style="border-color:var(--border);">
+                        <div class="flex items-center justify-between font-heading text-[24px] font-extrabold"><span>Total</span><span>$14,860.00</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 lg:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Payment Context</h5></div>
+            <div class="content-card-body space-y-4">
+              <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Payment Method</div>
+                <div class="mt-3 flex items-center gap-3">
+                  <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-accent/10 text-accent"><span class="icon text-xl" data-icon="landmark"></span></div>
+                  <div><div class="font-semibold text-text">Bank Transfer</div><div class="text-[13px] text-muted">HSBC Business · Ending 3304</div></div>
+                </div>
+              </div>
+              <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Status Timeline</div>
+                <div class="mt-4 space-y-4">
+                  <div class="flex gap-3"><div class="mt-1 flex h-8 w-8 items-center justify-center rounded-full bg-success/10 text-success"><span class="icon text-sm" data-icon="badge-check"></span></div><div><div class="font-semibold text-text">Invoice created</div><div class="text-[12px] text-muted">Apr 14, 09:18</div></div></div>
+                  <div class="flex gap-3"><div class="mt-1 flex h-8 w-8 items-center justify-center rounded-full bg-info/10 text-info"><span class="icon text-sm" data-icon="mail"></span></div><div><div class="font-semibold text-text">Client notified</div><div class="text-[12px] text-muted">Apr 14, 09:26</div></div></div>
+                  <div class="flex gap-3"><div class="mt-1 flex h-8 w-8 items-center justify-center rounded-full bg-warning/10 text-warning"><span class="icon text-sm" data-icon="clock-3"></span></div><div><div class="font-semibold text-text">Awaiting payment</div><div class="text-[12px] text-muted">Due Apr 17, 17:00</div></div></div>
+                </div>
+              </div>
+              <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Quick Actions</div>
+                <div class="mt-4 grid gap-3">
+                  <button class="inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white"><span class="icon" data-icon="send-horizontal"></span>Send Reminder</button>
+                  <button class="inline-flex items-center justify-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);"><span class="icon" data-icon="download"></span>Export CSV</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>Related Activity</h5><div class="text-[12px] text-muted">Internal review and finance coordination.</div></div>
+          <div class="content-card-body p-0">
+            <div class="overflow-x-auto">
+              <table class="data-table">
+                <thead><tr><th>Event</th><th>Owner</th><th>When</th><th>Note</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td class="font-semibold">Invoice approved</td><td>Finance Ops</td><td>Apr 14, 09:12</td><td>Line items and tax verified before issue.</td><td><span class="status-badge success">Complete</span></td></tr>
+                  <tr><td class="font-semibold">Client notification sent</td><td>Automation</td><td>Apr 14, 09:26</td><td>Email and PDF attachment delivered successfully.</td><td><span class="status-badge success">Complete</span></td></tr>
+                  <tr><td class="font-semibold">Reminder queued</td><td>Billing Bot</td><td>Apr 16, 10:00</td><td>Auto reminder if payment remains pending.</td><td><span class="status-badge pending">Queued</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

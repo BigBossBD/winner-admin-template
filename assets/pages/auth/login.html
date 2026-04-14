@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Login</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <main class="min-h-screen bg-bg px-4 py-6 transition-colors duration-300">
+    <div class="mx-auto flex min-h-[calc(100vh-48px)] max-w-6xl flex-col justify-between gap-8">
+      <div class="flex items-center justify-between">
+        <a href="../../../index.html" class="brand"><span class="icon" data-icon="badge-check"></span><span>Winner TAM</span></a>
+        <button class="topbar-btn" id="darkModeToggle" aria-label="Toggle dark mode"><span class="icon" id="darkModeToggleIcon" data-icon="moon"></span></button>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-2 lg:items-center">
+        <div class="animate-in opacity-0">
+          <div class="max-w-xl">
+            <div class="mb-3 inline-flex rounded-full bg-accent/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.22em] text-accent">Secure Access</div>
+            <h1 class="font-heading text-4xl font-extrabold tracking-[-0.04em] text-text sm:text-5xl">Sign in to your workspace</h1>
+            <p class="mt-4 text-[15px] leading-7 text-muted">Access analytics, customer operations, settings, and all shared workspace modules from one admin surface.</p>
+            <div class="mt-8 grid gap-3 sm:grid-cols-2">
+              <div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Session Security</div><div class="mt-2 text-[13px] text-text">Protected with MFA and trusted-device verification.</div></div>
+              <div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Recent Login</div><div class="mt-2 text-[13px] text-text">Dhaka, Bangladesh · 14 Apr 2026 · 11:42</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0">
+          <div class="mx-auto max-w-md rounded-[28px] border bg-card p-7 shadow-lg" style="border-color:var(--border);">
+            <div class="mb-6">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-muted">Welcome back</div>
+              <h2 class="mt-2 font-heading text-[28px] font-extrabold text-text">Login</h2>
+              <p class="mt-2 text-[13px] text-muted">Use your workspace credentials to continue.</p>
+            </div>
+            <div class="space-y-4">
+              <div><label class="panel-label">Email Address</label><input class="panel-input" type="email" placeholder="minhaj@winner.io"></div>
+              <div><label class="panel-label">Password</label><input class="panel-input" type="password" placeholder="Enter your password"></div>
+              <div class="flex items-center justify-between text-sm">
+                <label class="flex items-center gap-2 text-muted"><input type="checkbox" class="h-4 w-4 rounded border-border bg-input">Remember me</label>
+                <a href="#" class="font-semibold text-accent">Forgot password?</a>
+              </div>
+              <button class="w-full rounded-lg bg-accent px-4 py-3 text-sm font-semibold text-white">Sign In</button>
+              <button class="w-full rounded-lg border px-4 py-3 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card-hover);">Continue with SSO</button>
+            </div>
+            <div class="mt-6 flex items-center justify-between text-sm text-muted">
+              <a href="../../../index.html" class="inline-flex items-center gap-2 font-semibold text-text"><span class="icon" data-icon="arrow-left"></span>Back to dashboard</a>
+              <a href="./registration.html" class="font-semibold text-accent">Create account</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

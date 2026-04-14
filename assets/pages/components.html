@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Components</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Component System</div>
+            <h2>Reference patterns for the Winner TAM UI kit</h2>
+            <p>Buttons, cards, forms, and table patterns extracted from the admin shell so future pages stay consistent and submission-ready.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Reusable Patterns</div>
+              <div class="mt-1 font-heading text-2xl font-bold">24</div>
+              <div class="text-xs text-white/75">Shared across dashboard and utility pages</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Theme States</div>
+              <div class="mt-1 font-heading text-2xl font-bold">Dark + Accent</div>
+              <div class="text-xs text-white/75">Driven by runtime CSS variables</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="buttons" class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>Buttons</h5><div class="text-[12px] text-muted">Primary actions, soft buttons, and outline states.</div></div>
+          <div class="content-card-body space-y-6">
+            <div class="flex flex-wrap gap-3">
+              <button class="rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-accent-hover">Primary</button>
+              <button class="rounded-lg border px-4 py-2.5 text-sm font-semibold text-text transition-all duration-300 hover:text-accent" style="border-color:var(--border);background:var(--bg-card);">Secondary</button>
+              <button class="rounded-lg px-4 py-2.5 text-sm font-semibold text-accent transition-all duration-300 hover:bg-accent/10">Ghost</button>
+              <button class="rounded-lg bg-danger px-4 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:opacity-90">Danger</button>
+              <button class="rounded-full bg-accent/10 px-4 py-2.5 text-sm font-semibold text-accent transition-all duration-300 hover:bg-accent/15">Pill Action</button>
+            </div>
+            <div class="grid gap-3 md:grid-cols-3">
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">With Icon</div>
+                <button class="mt-3 inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white"><span class="icon" data-icon="user-plus"></span>Create User</button>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Split Action</div>
+                <div class="mt-3 inline-flex overflow-hidden rounded-lg border" style="border-color:var(--border);">
+                  <button class="bg-accent px-4 py-2.5 text-sm font-semibold text-white">Export</button>
+                  <button class="px-3 py-2.5 text-sm text-text" style="background:var(--bg-card);"><span class="icon" data-icon="chevron-right"></span></button>
+                </div>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Filter Chips</div>
+                <div class="mt-3 flex flex-wrap gap-2">
+                  <span class="rounded-full bg-accent/10 px-3 py-1.5 text-xs font-semibold text-accent">Active</span>
+                  <span class="rounded-full px-3 py-1.5 text-xs font-semibold text-muted" style="background:var(--bg-input);">Pending</span>
+                  <span class="rounded-full px-3 py-1.5 text-xs font-semibold text-muted" style="background:var(--bg-input);">Archived</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cards" class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>Cards</h5><div class="text-[12px] text-muted">Metric, content, and summary card patterns.</div></div>
+          <div class="content-card-body">
+            <div class="grid gap-3 lg:grid-cols-3">
+              <div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="users"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon text-[9px]" data-icon="arrow-up"></span> 12%</span></div><div class="stat-card-value">24,580</div><div class="stat-card-label">Example Stat Card</div></div>
+              <div class="surface-card">
+                <div class="flex items-start justify-between gap-3">
+                  <div><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Summary Card</div><div class="mt-2 text-lg font-semibold">Launch Readiness</div></div>
+                  <span class="status-badge success">Ready</span>
+                </div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Use this for compact context blocks with one action, one state, and one supporting description.</p>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Progress Card</div>
+                <div class="mt-3 text-lg font-semibold">Migration Coverage</div>
+                <div class="mt-4 progress-bar-custom"><div class="progress-fill w-0" data-width="86%"></div></div>
+                <div class="mt-2 flex items-center justify-between text-xs text-muted"><span>Tailwind conversion</span><span>86%</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="forms" class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>Forms</h5><div class="text-[12px] text-muted">Shared field styling for profile, billing, and content forms.</div></div>
+          <div class="content-card-body">
+            <div class="grid gap-4 lg:grid-cols-2">
+              <div>
+                <label class="panel-label">Full Name</label>
+                <input class="panel-input" type="text" value="Minhaj Uddin">
+              </div>
+              <div>
+                <label class="panel-label">Role</label>
+                <select class="panel-select"><option>Administrator</option><option>Manager</option><option>Contributor</option></select>
+              </div>
+              <div>
+                <label class="panel-label">Email Address</label>
+                <input class="panel-input" type="email" value="minhaj@winner.io">
+              </div>
+              <div>
+                <label class="panel-label">Workspace</label>
+                <input class="panel-input" type="text" value="Winner TAM Studio">
+              </div>
+              <div class="lg:col-span-2">
+                <label class="panel-label">Notes</label>
+                <textarea class="panel-textarea">This textarea matches the visual treatment used across settings and user-management pages.</textarea>
+              </div>
+            </div>
+            <div class="mt-6 grid gap-3 md:grid-cols-3">
+              <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Email Alerts</span><div class="toggle-switch active" role="switch" aria-label="Email Alerts"></div></div></div>
+              <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Autosave Drafts</span><div class="toggle-switch active" role="switch" aria-label="Autosave Drafts"></div></div></div>
+              <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Public Sharing</span><div class="toggle-switch" role="switch" aria-label="Public Sharing"></div></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tables" class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>Tables</h5><div class="text-[12px] text-muted">Dense data views with status badges and compact metadata.</div></div>
+          <div class="content-card-body p-0">
+            <div class="overflow-x-auto">
+              <table class="data-table">
+                <thead><tr><th>Pattern</th><th>Usage</th><th>Density</th><th>State</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td class="font-semibold">Orders Table</td><td>Dashboard</td><td>Comfortable</td><td>Default</td><td><span class="status-badge success">Live</span></td></tr>
+                  <tr><td class="font-semibold">Campaign Table</td><td>Analytics</td><td>Comfortable</td><td>Exportable</td><td><span class="status-badge success">Live</span></td></tr>
+                  <tr><td class="font-semibold">User Directory</td><td>Users</td><td>Medium</td><td>Filterable</td><td><span class="status-badge success">Live</span></td></tr>
+                  <tr><td class="font-semibold">API Keys</td><td>Settings</td><td>Medium</td><td>Auditable</td><td><span class="status-badge pending">Review</span></td></tr>
+                  <tr><td class="font-semibold">Legacy Imports</td><td>Utilities</td><td>Dense</td><td>Deprecated</td><td><span class="status-badge failed">Legacy</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

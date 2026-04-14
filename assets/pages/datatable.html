@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Data Table</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Data Table</div>
+            <h2>Dense records, clear filters, and scan-friendly pagination</h2>
+            <p>This page replaces Bootstrap table wrappers with a reusable Tailwind-driven data table pattern for admin datasets.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Active Rows</div>
+              <div class="mt-1 font-heading text-2xl font-bold">1,284</div>
+              <div class="text-xs text-white/75">Across all sales pipeline segments</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Filters Applied</div>
+              <div class="mt-1 font-heading text-2xl font-bold">4</div>
+              <div class="text-xs text-white/75">Status, region, owner, and stage</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="database"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Live</span></div><div class="stat-card-value">12</div><div class="stat-card-label">Visible Columns</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0891b2;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#0891b2;"><span class="icon" data-icon="search"></span></div><span class="stat-card-badge" style="background:rgba(6,182,212,0.1);color:#0891b2;">Fast</span></div><div class="stat-card-value">84ms</div><div class="stat-card-label">Search Response</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#d97706;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="file-text"></span></div><span class="stat-card-badge" style="background:rgba(245,158,11,0.12);color:#d97706;">Queued</span></div><div class="stat-card-value">3</div><div class="stat-card-label">Exports Pending</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#16a34a;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon" data-icon="badge-check"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Synced</span></div><div class="stat-card-value">99.8%</div><div class="stat-card-label">Record Integrity</div></div></div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-9">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Pipeline Records</h5><a href="#" class="text-[13px] font-semibold text-accent">Export CSV</a></div>
+            <div class="content-card-body">
+              <div class="datatable-toolbar">
+                <div class="datatable-search">
+                  <span class="icon" data-icon="search"></span>
+                  <input type="text" value="" placeholder="Search by company, owner, or deal ID">
+                </div>
+                <div class="datatable-filters">
+                  <button class="filter-chip active">Open</button>
+                  <button class="filter-chip active">North America</button>
+                  <button class="filter-chip">Assigned to Me</button>
+                  <button class="filter-chip">Enterprise</button>
+                  <button class="filter-chip">Last 30 Days</button>
+                </div>
+              </div>
+              <div class="datatable-meta">
+                <span>Showing <strong>1-8</strong> of <strong>1,284</strong> rows</span>
+                <span>•</span>
+                <span>Sorted by <strong>Revenue Potential</strong></span>
+                <span>•</span>
+                <span>Rows per page: <strong>8</strong></span>
+              </div>
+            </div>
+            <div class="content-card-body p-0">
+              <div class="overflow-x-auto">
+                <table class="data-table">
+                  <thead><tr><th>Deal ID</th><th>Company</th><th>Owner</th><th>Region</th><th>Stage</th><th>Value</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td class="font-semibold">DL-10482</td><td>Northstar Labs</td><td>Sarah Johnson</td><td>US East</td><td>Negotiation</td><td class="font-semibold">$48,000</td><td><span class="status-badge success">Hot</span></td></tr>
+                    <tr><td class="font-semibold">DL-10481</td><td>Verde Commerce</td><td>Mike Chen</td><td>Canada</td><td>Proposal Sent</td><td class="font-semibold">$19,500</td><td><span class="status-badge pending">Follow-up</span></td></tr>
+                    <tr><td class="font-semibold">DL-10477</td><td>Astra Retail Group</td><td>Nadia Akter</td><td>US West</td><td>Demo Scheduled</td><td class="font-semibold">$31,200</td><td><span class="status-badge success">Qualified</span></td></tr>
+                    <tr><td class="font-semibold">DL-10473</td><td>Metric Forge</td><td>Emily Davis</td><td>UK</td><td>Contract Review</td><td class="font-semibold">$55,400</td><td><span class="status-badge pending">Legal</span></td></tr>
+                    <tr><td class="font-semibold">DL-10470</td><td>Novum Health</td><td>Sarah Johnson</td><td>Germany</td><td>Discovery</td><td class="font-semibold">$12,900</td><td><span class="status-badge pending">Research</span></td></tr>
+                    <tr><td class="font-semibold">DL-10468</td><td>Arc One Media</td><td>Mike Chen</td><td>Australia</td><td>Closed Won</td><td class="font-semibold">$26,750</td><td><span class="status-badge success">Won</span></td></tr>
+                    <tr><td class="font-semibold">DL-10463</td><td>Polar Systems</td><td>Nadia Akter</td><td>US Central</td><td>Proposal Sent</td><td class="font-semibold">$17,600</td><td><span class="status-badge pending">Pending</span></td></tr>
+                    <tr><td class="font-semibold">DL-10455</td><td>Orbit Ledger</td><td>Emily Davis</td><td>Singapore</td><td>Closed Lost</td><td class="font-semibold">$41,000</td><td><span class="status-badge failed">Lost</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="pagination-wrap">
+                <div class="text-[12px] text-muted">Page <strong class="text-text">1</strong> of <strong class="text-text">161</strong></div>
+                <div class="pagination-buttons">
+                  <button class="pagination-chip"><span class="icon" data-icon="arrow-left"></span></button>
+                  <button class="pagination-chip active">1</button>
+                  <button class="pagination-chip">2</button>
+                  <button class="pagination-chip">3</button>
+                  <button class="pagination-chip">4</button>
+                  <button class="pagination-chip"><span class="icon" data-icon="chevron-right"></span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-3">
+          <div class="space-y-3">
+            <div class="content-card">
+              <div class="content-card-header"><h5>Table Controls</h5></div>
+              <div class="content-card-body space-y-4">
+                <div><label class="panel-label">Density</label><select class="panel-select"><option>Comfortable</option><option>Compact</option><option>Spacious</option></select></div>
+                <div><label class="panel-label">Default Sort</label><select class="panel-select"><option>Revenue Potential</option><option>Updated At</option><option>Owner</option></select></div>
+                <div><label class="panel-label">Visible Columns</label><select class="panel-select"><option>12 Columns</option><option>8 Columns</option><option>6 Columns</option></select></div>
+              </div>
+            </div>
+            <div class="content-card">
+              <div class="content-card-header"><h5>Dataset Health</h5></div>
+              <div class="content-card-body">
+                <div class="progress-item"><div class="progress-item-header"><span>Sync Coverage</span><strong>99%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="99%"></div></div></div>
+                <div class="progress-item"><div class="progress-item-header"><span>Owner Mapping</span><strong>96%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="96%"></div></div></div>
+                <div class="progress-item"><div class="progress-item-header"><span>Required Fields</span><strong>91%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="91%"></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

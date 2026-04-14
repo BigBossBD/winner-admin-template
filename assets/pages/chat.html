@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Chat</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Realtime Workspace</div>
+            <h2>Chat layout for support desks, internal ops, and account coordination</h2>
+            <p>Built as a modern admin conversation view with contact sidebar, active thread, rich message bubbles, and a footer composer ready for backend wiring later.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Open Threads</div>
+              <div class="mt-1 font-heading text-2xl font-bold">18</div>
+              <div class="text-xs text-white/75">6 active right now</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Avg Response</div>
+              <div class="mt-1 font-heading text-2xl font-bold">02:14</div>
+              <div class="text-xs text-white/75">Inside the current SLA</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="message-square-text"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Live</span></div><div class="stat-card-value">124</div><div class="stat-card-label">Messages Today</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0891b2;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#0891b2;"><span class="icon" data-icon="users"></span></div><span class="stat-card-badge" style="background:rgba(6,182,212,0.1);color:#0891b2;">Team</span></div><div class="stat-card-value">7</div><div class="stat-card-label">Agents Online</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#d97706;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="bell"></span></div><span class="stat-card-badge" style="background:rgba(245,158,11,0.12);color:#d97706;">Priority</span></div><div class="stat-card-value">3</div><div class="stat-card-label">Threads Need Escalation</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#7c3aed;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(124,58,237,0.12);color:#7c3aed;"><span class="icon" data-icon="badge-check"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">97%</span></div><div class="stat-card-value">SLA</div><div class="stat-card-label">Resolution target met</div></div></div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Conversations</h5><div class="text-[12px] text-muted">Pinned and recent threads</div></div>
+            <div class="content-card-body space-y-4">
+              <div class="rounded-[18px] border px-4 py-3" style="border-color:var(--border);background:var(--bg-card-hover);">
+                <div class="flex items-center gap-3">
+                  <span class="icon text-muted" data-icon="search"></span>
+                  <input type="text" value="" placeholder="Search contact or thread" class="w-full bg-transparent text-sm text-text outline-none placeholder:text-muted">
+                </div>
+              </div>
+
+              <div class="space-y-3">
+                <div class="rounded-[22px] border px-4 py-4" style="border-color:rgba(13,148,136,0.28);background:rgba(13,148,136,0.12);">
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <div class="flex h-11 w-11 items-center justify-center rounded-full bg-accent text-sm font-bold text-white">NC</div>
+                      <div><div class="font-semibold text-text">Northstar Client</div><div class="text-[12px] text-muted">Invoice clarification</div></div>
+                    </div>
+                    <span class="rounded-full bg-white/80 px-2 py-0.5 text-[11px] font-semibold text-slate-900">2</span>
+                  </div>
+                  <div class="mt-3 text-[13px] leading-6 text-text">Can you confirm whether onboarding support is included in the current invoice?</div>
+                  <div class="mt-2 text-[11px] uppercase tracking-[0.14em] text-muted">Updated 2m ago</div>
+                </div>
+
+                <div class="rounded-[22px] border px-4 py-4" style="border-color:var(--border);background:var(--bg-card-hover);">
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <div class="flex h-11 w-11 items-center justify-center rounded-full bg-sky-500 text-sm font-bold text-white">SJ</div>
+                      <div><div class="font-semibold text-text">Sarah Johnson</div><div class="text-[12px] text-muted">Design review notes</div></div>
+                    </div>
+                    <div class="text-[11px] uppercase tracking-[0.14em] text-muted">12m</div>
+                  </div>
+                  <div class="mt-3 text-[13px] leading-6 text-muted">Need final approval on the breadcrumb card spacing before packaging.</div>
+                </div>
+
+                <div class="rounded-[22px] border px-4 py-4" style="border-color:var(--border);background:var(--bg-card-hover);">
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <div class="flex h-11 w-11 items-center justify-center rounded-full bg-violet-500 text-sm font-bold text-white">MC</div>
+                      <div><div class="font-semibold text-text">Mike Chen</div><div class="text-[12px] text-muted">Build pipeline</div></div>
+                    </div>
+                    <div class="text-[11px] uppercase tracking-[0.14em] text-muted">31m</div>
+                  </div>
+                  <div class="mt-3 text-[13px] leading-6 text-muted">Multi-page build is stable. Need the final page list before release tagging.</div>
+                </div>
+
+                <div class="rounded-[22px] border px-4 py-4" style="border-color:var(--border);background:var(--bg-card-hover);">
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                      <div class="flex h-11 w-11 items-center justify-center rounded-full bg-amber-500 text-sm font-bold text-white">FO</div>
+                      <div><div class="font-semibold text-text">Finance Ops</div><div class="text-[12px] text-muted">Payment status update</div></div>
+                    </div>
+                    <div class="text-[11px] uppercase tracking-[0.14em] text-muted">1h</div>
+                  </div>
+                  <div class="mt-3 text-[13px] leading-6 text-muted">Northstar wire instruction sent. Waiting for remittance reference.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 lg:col-span-8">
+          <div class="content-card h-full">
+            <div class="content-card-header">
+              <div class="flex items-center gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-full bg-accent text-sm font-bold text-white">NC</div>
+                <div>
+                  <h5>Northstar Client</h5>
+                  <div class="mt-1 text-[12px] text-muted">Billing Coordinator · Active now</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button class="topbar-btn" aria-label="Call contact"><span class="icon" data-icon="phone-call"></span></button>
+                <button class="topbar-btn" aria-label="Video contact"><span class="icon" data-icon="video"></span></button>
+                <button class="topbar-btn" aria-label="Thread actions"><span class="icon" data-icon="more-vertical"></span></button>
+              </div>
+            </div>
+            <div class="content-card-body flex h-full flex-col gap-4">
+              <div class="max-h-[520px] space-y-4 overflow-y-auto pr-2">
+                <div class="flex items-start gap-3">
+                  <div class="flex h-9 w-9 items-center justify-center rounded-full bg-accent/10 text-sm font-bold text-accent">NC</div>
+                  <div class="max-w-[78%] rounded-[20px] rounded-tl-sm px-4 py-3 text-[14px] leading-6 text-text" style="background:var(--bg-card-hover);border:1px solid var(--border);">
+                    Hi team, we’re reviewing the April invoice now. Can you confirm whether the integration support hours include the packaging prep for CodeCanyon?
+                    <div class="mt-2 text-[11px] uppercase tracking-[0.14em] text-muted">09:14</div>
+                  </div>
+                </div>
+
+                <div class="flex items-start justify-end gap-3">
+                  <div class="max-w-[78%] rounded-[20px] rounded-tr-sm bg-accent px-4 py-3 text-[14px] leading-6 text-white">
+                    Yes. The implementation support line item covers the Vite integration, page finalization, and submission-oriented packaging review.
+                    <div class="mt-2 text-[11px] uppercase tracking-[0.14em] text-white/70">09:16</div>
+                  </div>
+                  <div class="flex h-9 w-9 items-center justify-center rounded-full bg-sky-500 text-sm font-bold text-white">MT</div>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <div class="flex h-9 w-9 items-center justify-center rounded-full bg-accent/10 text-sm font-bold text-accent">NC</div>
+                  <div class="max-w-[78%] rounded-[20px] rounded-tl-sm px-4 py-3 text-[14px] leading-6 text-text" style="background:var(--bg-card-hover);border:1px solid var(--border);">
+                    Perfect. Please share the PDF version as well because our procurement team needs a formal attachment before release approval.
+                    <div class="mt-2 text-[11px] uppercase tracking-[0.14em] text-muted">09:18</div>
+                  </div>
+                </div>
+
+                <div class="flex items-start justify-end gap-3">
+                  <div class="max-w-[78%] rounded-[20px] rounded-tr-sm bg-accent px-4 py-3 text-[14px] leading-6 text-white">
+                    Attached in the thread summary and also available from the invoice page. I’ll trigger a fresh copy after the latest scope note lands.
+                    <div class="mt-2 text-[11px] uppercase tracking-[0.14em] text-white/70">09:20</div>
+                  </div>
+                  <div class="flex h-9 w-9 items-center justify-center rounded-full bg-sky-500 text-sm font-bold text-white">MT</div>
+                </div>
+
+                <div class="flex items-center gap-3 pl-12 text-[12px] text-muted">
+                  <span class="inline-flex items-center gap-2"><span class="icon" data-icon="message-square-text"></span>Northstar Client is typing</span>
+                </div>
+              </div>
+
+              <div class="rounded-[24px] border p-3" style="border-color:var(--border);background:var(--bg-card-hover);">
+                <div class="flex flex-col gap-3 lg:flex-row lg:items-end">
+                  <div class="flex-1 rounded-[18px] border px-4 py-3" style="border-color:var(--border);background:var(--bg-card);">
+                    <div class="text-[11px] uppercase tracking-[0.14em] text-muted">Reply</div>
+                    <textarea class="mt-2 h-24 w-full resize-none bg-transparent text-sm leading-6 text-text outline-none placeholder:text-muted" placeholder="Type your message, attach an invoice note, or hand off the thread..."></textarea>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <button class="topbar-btn" aria-label="Attach file"><span class="icon" data-icon="paperclip"></span></button>
+                    <button class="topbar-btn" aria-label="Emoji"><span class="icon" data-icon="smile-plus"></span></button>
+                    <button class="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-3 text-sm font-semibold text-white"><span class="icon" data-icon="send-horizontal"></span>Send</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Escalation Queue</div><div class="mt-2 text-[22px] font-heading font-bold text-text">3</div><div class="mt-2 text-[13px] text-muted">Waiting for finance or legal review</div></div></div>
+        <div class="animate-in opacity-0"><div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Attachments Today</div><div class="mt-2 text-[22px] font-heading font-bold text-text">14</div><div class="mt-2 text-[13px] text-muted">PDFs, CSVs, and invoice copies</div></div></div>
+        <div class="animate-in opacity-0"><div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Median First Reply</div><div class="mt-2 text-[22px] font-heading font-bold text-text">01:09</div><div class="mt-2 text-[13px] text-muted">Best-performing support window this week</div></div></div>
+        <div class="animate-in opacity-0"><div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Resolved Today</div><div class="mt-2 text-[22px] font-heading font-bold text-text">27</div><div class="mt-2 text-[13px] text-muted">11 closed with same-day turnaround</div></div></div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

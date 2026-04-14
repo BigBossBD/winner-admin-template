@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Blank Page</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content" role="main">
+      <section class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>Blank Starter Page</h5><div class="text-[12px] text-muted">Use this as the starting point for new custom pages.</div></div>
+          <div class="content-card-body">
+            <div class="rounded-[22px] border border-dashed px-8 py-14 text-center" style="border-color:var(--border);background:var(--bg-card-hover);">
+              <div class="mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-full bg-accent/10 text-accent"><span class="icon text-3xl" data-icon="layout-template"></span></div>
+              <h2 class="font-heading text-[30px] font-extrabold">Your canvas starts here</h2>
+              <p class="mx-auto mt-3 max-w-2xl text-[14px] leading-7 text-muted">This page intentionally leaves the main content area open so you can build new dashboard modules, internal tools, or landing screens while keeping the shared Winner TAM shell intact.</p>
+              <div class="mt-8 flex flex-wrap justify-center gap-3">
+                <a href="./database.html" class="rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white">Open Database Page</a>
+                <a href="./datatable.html" class="rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);">Open Data Table</a>
+                <a href="./components.html" class="rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);">Browse Components</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-4 grid gap-3 lg:grid-cols-3">
+        <div class="animate-in opacity-0">
+          <div class="content-card h-full"><div class="content-card-header"><h5>Auth Pages</h5></div><div class="content-card-body space-y-3"><a href="./auth/login.html" class="surface-card block transition-all duration-300 hover:-translate-y-0.5"><div class="font-semibold">Login</div><div class="mt-1 text-xs text-muted">Standalone sign-in page with theme support.</div></a><a href="./auth/registration.html" class="surface-card block transition-all duration-300 hover:-translate-y-0.5"><div class="font-semibold">Registration</div><div class="mt-1 text-xs text-muted">Account creation form for onboarding flows.</div></a></div></div>
+        </div>
+        <div class="animate-in opacity-0">
+          <div class="content-card h-full"><div class="content-card-header"><h5>Error Page</h5></div><div class="content-card-body"><a href="./errors/404.html" class="surface-card block transition-all duration-300 hover:-translate-y-0.5"><div class="font-semibold">404 Not Found</div><div class="mt-1 text-xs text-muted">Error template with clear recovery actions.</div></a></div></div>
+        </div>
+        <div class="animate-in opacity-0">
+          <div class="content-card h-full"><div class="content-card-header"><h5>Guidance</h5></div><div class="content-card-body"><div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Recommended usage</div><div class="mt-3 text-[13px] leading-6 text-text">Copy this page when you need a new shell-backed view. Replace the dashed placeholder with your page-specific sections and keep the sidebar/topbar/settings panel intact.</div></div></div></div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

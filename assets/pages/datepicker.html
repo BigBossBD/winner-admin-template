@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Datepicker</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Date Inputs</div>
+            <h2>Calendar-based fields for booking, billing cycles, and timed actions</h2>
+            <p>Use these patterns for single-date selection, datetime scheduling, month-based reporting, and time-slot entry without Bootstrap form widgets.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Default Format</div>
+              <div class="mt-1 font-heading text-2xl font-bold">ISO</div>
+              <div class="text-xs text-white/75">Safe for storage and APIs</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Timezone Aware</div>
+              <div class="mt-1 font-heading text-2xl font-bold">UTC+6</div>
+              <div class="text-xs text-white/75">Display-level scheduling preview</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="calendar-days"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Ready</span></div><div class="stat-card-value">4</div><div class="stat-card-label">Input Variants</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0891b2;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#0891b2;"><span class="icon" data-icon="clock-3"></span></div><span class="stat-card-badge" style="background:rgba(6,182,212,0.1);color:#0891b2;">Timed</span></div><div class="stat-card-value">09:30</div><div class="stat-card-label">Example Slot</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#d97706;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="circle-alert"></span></div><span class="stat-card-badge" style="background:rgba(245,158,11,0.12);color:#d97706;">Watch</span></div><div class="stat-card-value">2</div><div class="stat-card-label">Blackout Dates</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#16a34a;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon" data-icon="badge-check"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Synced</span></div><div class="stat-card-value">12</div><div class="stat-card-label">Future Slots</div></div></div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-8">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Datepicker Fields</h5><div class="text-[12px] text-muted">Native inputs wrapped in the same utility-driven visual system.</div></div>
+            <div class="content-card-body">
+              <div class="grid gap-4 md:grid-cols-2">
+                <div>
+                  <label class="panel-label">Launch Date</label>
+                  <div class="date-input-shell">
+                    <input class="panel-input" type="date" value="2026-04-14">
+                    <span class="icon" data-icon="calendar-days"></span>
+                  </div>
+                </div>
+                <div>
+                  <label class="panel-label">Campaign Schedule</label>
+                  <div class="date-input-shell">
+                    <input class="panel-input" type="datetime-local" value="2026-04-15T09:30">
+                    <span class="icon" data-icon="clock-3"></span>
+                  </div>
+                </div>
+                <div>
+                  <label class="panel-label">Billing Month</label>
+                  <div class="date-input-shell">
+                    <input class="panel-input" type="month" value="2026-04">
+                    <span class="icon" data-icon="calendar-days"></span>
+                  </div>
+                </div>
+                <div>
+                  <label class="panel-label">Quiet Hours Start</label>
+                  <div class="date-input-shell">
+                    <input class="panel-input" type="time" value="22:00">
+                    <span class="icon" data-icon="clock-3"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-6">
+                <div class="panel-label">Quick Presets</div>
+                <div class="date-preset-row">
+                  <button class="date-preset-chip active">Today</button>
+                  <button class="date-preset-chip">Tomorrow</button>
+                  <button class="date-preset-chip">This Friday</button>
+                  <button class="date-preset-chip">Next Month</button>
+                  <button class="date-preset-chip">Quarter End</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Selection Summary</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="mini-date-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Primary Date</div>
+                <div class="mt-2 text-[16px] font-semibold">April 14, 2026</div>
+                <div class="mt-2 text-[13px] leading-6 text-muted">Launch prep starts today and handoff is scheduled for April 30.</div>
+              </div>
+              <div class="mini-date-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Time Window</div>
+                <div class="mt-2 text-[16px] font-semibold">09:30 to 11:00</div>
+                <div class="mt-2 text-[13px] leading-6 text-muted">Recommended for review sessions with product, growth, and QA.</div>
+              </div>
+              <div class="mini-date-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Timezone Note</div>
+                <div class="mt-2 text-[16px] font-semibold">Display in Asia/Dhaka</div>
+                <div class="mt-2 text-[13px] leading-6 text-muted">Store values in UTC and convert at render time to avoid session drift.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-7">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Availability Notes</h5></div>
+            <div class="content-card-body p-0">
+              <div class="overflow-x-auto">
+                <table class="data-table">
+                  <thead><tr><th>Window</th><th>Owner</th><th>Context</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td class="font-semibold">Apr 14 · 09:30</td><td>Minhaj</td><td>Product sync</td><td><span class="status-badge success">Open</span></td></tr>
+                    <tr><td class="font-semibold">Apr 15 · 11:00</td><td>Sarah Johnson</td><td>Demo dry run</td><td><span class="status-badge pending">Tentative</span></td></tr>
+                    <tr><td class="font-semibold">Apr 17 · 14:00</td><td>Mike Chen</td><td>Webinar prep</td><td><span class="status-badge success">Reserved</span></td></tr>
+                    <tr><td class="font-semibold">Apr 22 · 18:00</td><td>Billing Ops</td><td>Lock window</td><td><span class="status-badge failed">Blocked</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-5">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Implementation Notes</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Use Cases</div>
+                <div class="mt-2 text-[15px] font-semibold">Scheduling, reports, billing cycles</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Keep the interaction native where possible, and wrap the field visually so it matches the rest of the template.</p>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Validation</div>
+                <div class="mt-2 text-[15px] font-semibold">Always pair with server-side checks</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Client formatting is presentation only. The final date range and timezone rules should still be enforced server-side.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

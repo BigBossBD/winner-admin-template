@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Upload</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Drag & Drop</div>
+            <h2>Upload files with a dropzone that feels native to the dashboard</h2>
+            <p>Use this pattern for CSV imports, report attachments, media uploads, or any admin flow that needs a clean drop target and file preview.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Supported Types</div>
+              <div class="mt-1 font-heading text-2xl font-bold">CSV, PDF</div>
+              <div class="text-xs text-white/75">XLSX, ZIP, and image packs too</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Max Payload</div>
+              <div class="mt-1 font-heading text-2xl font-bold">25MB</div>
+              <div class="text-xs text-white/75">Per batch for demo purposes</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="arrow-up"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Ready</span></div><div class="stat-card-value">1</div><div class="stat-card-label">Dropzone Variant</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0891b2;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#0891b2;"><span class="icon" data-icon="file-text"></span></div><span class="stat-card-badge" style="background:rgba(6,182,212,0.1);color:#0891b2;">Preview</span></div><div class="stat-card-value">Live</div><div class="stat-card-label">File List Feedback</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#d97706;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="circle-alert"></span></div><span class="stat-card-badge" style="background:rgba(245,158,11,0.12);color:#d97706;">Check</span></div><div class="stat-card-value">3</div><div class="stat-card-label">Validation Rules</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#16a34a;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon" data-icon="badge-check"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Fast</span></div><div class="stat-card-value">0.8s</div><div class="stat-card-label">Preview Render</div></div></div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-8">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Import Dropzone</h5><div class="text-[12px] text-muted">Drag files into the panel or open the file picker.</div></div>
+            <div class="content-card-body">
+              <div class="upload-dropzone" data-upload-dropzone data-upload-target="uploadDemoList">
+                <input class="upload-dropzone-input" type="file" multiple accept=".csv,.xlsx,.zip,.pdf,image/*">
+                <div class="upload-dropzone-badge">Batch Upload</div>
+                <div class="upload-dropzone-icon"><span class="icon" data-icon="arrow-up"></span></div>
+                <div class="upload-dropzone-title">Drop files here to prepare an import</div>
+                <div class="upload-dropzone-text">CSV, XLSX, ZIP, PDF, or image bundles. Use this as the visual base for your own upload endpoints later.</div>
+                <div class="mt-3 text-[12px] font-semibold text-muted" data-upload-label>CSV, XLSX, ZIP, PDF up to 25MB</div>
+                <div class="upload-dropzone-actions">
+                  <button class="rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white" data-upload-browse type="button">Browse Files</button>
+                  <button class="rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);" type="button">Use Sample Batch</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Upload Rules</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Before Import</div>
+                <div class="mt-2 text-[15px] font-semibold">Validate headers and mime types</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Reject unsupported formats early and give the user a plain reason instead of a generic failure.</p>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Best Practice</div>
+                <div class="mt-2 text-[15px] font-semibold">Show preview, then upload</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">This page stops at client-side preview so you can connect it later to Laravel endpoints without reworking the UI.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-7">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Prepared Files</h5><div class="text-[12px] text-muted">Updated live when files are dropped or selected.</div></div>
+            <div class="content-card-body">
+              <div class="upload-list" id="uploadDemoList">
+                <div class="upload-file-row">
+                  <div class="upload-file-icon"><span class="icon" data-icon="file-text"></span></div>
+                  <div class="upload-file-meta"><strong>subscriber-import-april.csv</strong><span>184 KB • text/csv</span></div>
+                  <div class="upload-file-status">Ready</div>
+                </div>
+                <div class="upload-file-row">
+                  <div class="upload-file-icon"><span class="icon" data-icon="file-text"></span></div>
+                  <div class="upload-file-meta"><strong>campaign-assets.zip</strong><span>4.2 MB • application/zip</span></div>
+                  <div class="upload-file-status">Ready</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-5">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Import Checklist</h5></div>
+            <div class="content-card-body p-0">
+              <div class="overflow-x-auto">
+                <table class="data-table">
+                  <thead><tr><th>Check</th><th>Purpose</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td class="font-semibold">Mime type</td><td>Prevent unsupported payloads</td><td><span class="status-badge success">Pass</span></td></tr>
+                    <tr><td class="font-semibold">Size limit</td><td>Protect queue and memory usage</td><td><span class="status-badge pending">Verify</span></td></tr>
+                    <tr><td class="font-semibold">Duplicate names</td><td>Avoid accidental overwrite</td><td><span class="status-badge pending">Optional</span></td></tr>
+                    <tr><td class="font-semibold">Virus scan</td><td>Security review for attachments</td><td><span class="status-badge failed">Backend</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

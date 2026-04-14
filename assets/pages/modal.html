@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Modals</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative">
+          <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Modal Patterns</div>
+          <h2>Custom modal system for utility dialogs and approvals</h2>
+          <p>These dialogs replace Bootstrap modals with lightweight utility-based panels and a shared JS controller.</p>
+        </div>
+      </section>
+
+      <section id="modal-examples" class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>Open Modal Examples</h5><div class="text-[12px] text-muted">Click any trigger to test the custom modal system.</div></div>
+          <div class="content-card-body">
+            <div class="grid gap-3 md:grid-cols-3">
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Confirmation</div>
+                <div class="mt-2 text-[13px] leading-6 text-text">Use for destructive or irreversible actions.</div>
+                <button class="mt-4 rounded-lg bg-danger px-4 py-2.5 text-sm font-semibold text-white" data-modal-open="confirm-delete">Open Confirm Modal</button>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Details Panel</div>
+                <div class="mt-2 text-[13px] leading-6 text-text">Use for contextual previews and record summaries.</div>
+                <button class="mt-4 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white" data-modal-open="user-preview">Open Preview Modal</button>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Action Form</div>
+                <div class="mt-2 text-[13px] leading-6 text-text">Use for quick actions that don’t need a full page.</div>
+                <button class="mt-4 rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);" data-modal-open="invite-member">Open Form Modal</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div class="modal-overlay" id="modalOverlay"></div>
+
+  <div class="modal-panel" id="modal-confirm-delete" role="dialog" aria-modal="true" aria-labelledby="confirmDeleteTitle">
+    <div class="modal-header">
+      <div><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Confirmation</div><h5 id="confirmDeleteTitle" class="mt-2 text-lg font-bold">Delete legacy workspace?</h5></div>
+      <button class="offcanvas-close" data-modal-close aria-label="Close modal"><span class="icon" data-icon="x"></span></button>
+    </div>
+    <div class="modal-body">
+      <p class="text-[14px] leading-7 text-muted">This will permanently remove the archived workspace, including stored backups older than 90 days. This action cannot be undone.</p>
+    </div>
+    <div class="modal-footer">
+      <button class="rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);" data-modal-close>Cancel</button>
+      <button class="rounded-lg bg-danger px-4 py-2.5 text-sm font-semibold text-white" data-modal-close>Delete Workspace</button>
+    </div>
+  </div>
+
+  <div class="modal-panel" id="modal-user-preview" role="dialog" aria-modal="true" aria-labelledby="userPreviewTitle">
+    <div class="modal-header">
+      <div><div class="text-[11px] uppercase tracking-[0.16em] text-muted">User Preview</div><h5 id="userPreviewTitle" class="mt-2 text-lg font-bold">Sarah Johnson</h5></div>
+      <button class="offcanvas-close" data-modal-close aria-label="Close modal"><span class="icon" data-icon="x"></span></button>
+    </div>
+    <div class="modal-body">
+      <div class="flex items-center gap-4">
+        <div class="team-avatar h-14 w-14 text-base" style="background:linear-gradient(135deg,#f472b6,#ec4899);">SJ</div>
+        <div><div class="font-semibold">Growth Lead</div><div class="text-xs text-muted">Last active 18 minutes ago</div></div>
+      </div>
+      <div class="mt-6 grid gap-3 md:grid-cols-2">
+        <div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Workspace</div><div class="mt-2 font-semibold">Winner TAM Studio</div></div>
+        <div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Permissions</div><div class="mt-2 font-semibold">Manager + Export Access</div></div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);" data-modal-close>Close</button>
+      <button class="rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white">View Profile</button>
+    </div>
+  </div>
+
+  <div class="modal-panel" id="modal-invite-member" role="dialog" aria-modal="true" aria-labelledby="inviteMemberTitle">
+    <div class="modal-header">
+      <div><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Invite Member</div><h5 id="inviteMemberTitle" class="mt-2 text-lg font-bold">Add teammate to workspace</h5></div>
+      <button class="offcanvas-close" data-modal-close aria-label="Close modal"><span class="icon" data-icon="x"></span></button>
+    </div>
+    <div class="modal-body">
+      <div class="grid gap-4">
+        <div><label class="panel-label">Full Name</label><input class="panel-input" type="text" placeholder="e.g. Nadia Patel"></div>
+        <div><label class="panel-label">Email Address</label><input class="panel-input" type="email" placeholder="nadia@winner.io"></div>
+        <div><label class="panel-label">Role</label><select class="panel-select"><option>Member</option><option>Manager</option><option>Admin</option></select></div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);" data-modal-close>Cancel</button>
+      <button class="rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white" data-modal-close>Send Invite</button>
+    </div>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

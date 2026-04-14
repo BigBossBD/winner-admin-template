@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Database</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Database Ops</div>
+            <h2>Operational visibility across schema, backups, and performance</h2>
+            <p>Monitor migrations, replication health, query latency, and backup reliability without leaving the admin console.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Tables</div>
+              <div class="mt-1 font-heading text-2xl font-bold">142</div>
+              <div class="text-xs text-white/75">18 heavily indexed production tables</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Backup Window</div>
+              <div class="mt-1 font-heading text-2xl font-bold">07m 42s</div>
+              <div class="text-xs text-white/75">Last successful snapshot overnight</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-4 grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="database"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon text-[9px]" data-icon="arrow-up"></span> 2.3%</span></div><div class="stat-card-value">18.6GB</div><div class="stat-card-label">Primary Dataset</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#06b6d4;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#06b6d4;"><span class="icon" data-icon="clock-3"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon text-[9px]" data-icon="arrow-up"></span> 99.98%</span></div><div class="stat-card-value">42ms</div><div class="stat-card-label">Avg Query Latency</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#f59e0b;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="shield"></span></div><span class="stat-card-badge" style="background:rgba(239,68,68,0.1);color:#dc2626;"><span class="icon text-[9px]" data-icon="arrow-down"></span> 3 pending</span></div><div class="stat-card-value">7</div><div class="stat-card-label">Migration Jobs</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#8b5cf6;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(139,92,246,0.1);color:#7c3aed;"><span class="icon" data-icon="badge-check"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon text-[9px]" data-icon="arrow-up"></span> 31 days</span></div><div class="stat-card-value">Healthy</div><div class="stat-card-label">Replica Status</div></div></div>
+      </section>
+
+      <section class="mb-4 grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-8">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Migration Timeline</h5><a href="#" class="text-[13px] font-semibold text-accent">Run Dry Check</a></div>
+            <div class="content-card-body p-0">
+              <div class="overflow-x-auto">
+                <table class="data-table">
+                  <thead><tr><th>Migration</th><th>Environment</th><th>Started</th><th>Duration</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td class="font-semibold">2026_04_14_103200_add_indexes_to_orders</td><td>Production</td><td>Today, 10:32</td><td>38s</td><td><span class="status-badge success">Applied</span></td></tr>
+                    <tr><td class="font-semibold">2026_04_13_221500_create_activity_rollups</td><td>Production</td><td>Yesterday, 22:15</td><td>1m 12s</td><td><span class="status-badge success">Applied</span></td></tr>
+                    <tr><td class="font-semibold">2026_04_13_093000_backfill_invoice_flags</td><td>Staging</td><td>Yesterday, 09:30</td><td>Pending</td><td><span class="status-badge pending">Queued</span></td></tr>
+                    <tr><td class="font-semibold">2026_04_12_144200_drop_legacy_metrics</td><td>Staging</td><td>Apr 12, 14:42</td><td>Rolled back</td><td><span class="status-badge failed">Review</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Backup Health</h5></div>
+            <div class="content-card-body">
+              <div class="progress-item"><div class="progress-item-header"><span>Daily Snapshot</span><strong>100%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="100%"></div></div></div>
+              <div class="progress-item"><div class="progress-item-header"><span>Weekly Archive</span><strong>94%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="94%"></div></div></div>
+              <div class="progress-item"><div class="progress-item-header"><span>Cross-Region Copy</span><strong>88%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="88%"></div></div></div>
+              <div class="mt-6 space-y-3">
+                <div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Last backup</div><div class="mt-2 text-[13px] leading-6 text-text">Completed at 02:14 UTC with zero verification errors.</div></div>
+                <div class="surface-card"><div class="text-[11px] uppercase tracking-[0.16em] text-muted">Restore target</div><div class="mt-2 text-[13px] leading-6 text-text">Estimated point-in-time recovery objective is under 12 minutes.</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>Top Slow Queries</h5><a href="#" class="text-[13px] font-semibold text-accent">Open Profiler</a></div>
+          <div class="content-card-body p-0">
+            <div class="overflow-x-auto">
+              <table class="data-table">
+                <thead><tr><th>Signature</th><th>p95</th><th>Calls</th><th>Origin</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td class="font-semibold">SELECT * FROM activity_logs WHERE workspace_id = ? ORDER BY created_at DESC</td><td>184ms</td><td>14.2k</td><td>Analytics Feed</td><td><span class="status-badge pending">Tune</span></td></tr>
+                  <tr><td class="font-semibold">UPDATE orders SET sync_state = ? WHERE external_id = ?</td><td>139ms</td><td>8.1k</td><td>Stripe Sync</td><td><span class="status-badge success">Stable</span></td></tr>
+                  <tr><td class="font-semibold">INSERT INTO event_rollups (workspace_id, day, count)</td><td>121ms</td><td>5.7k</td><td>Aggregation Job</td><td><span class="status-badge success">Stable</span></td></tr>
+                  <tr><td class="font-semibold">DELETE FROM temp_import_rows WHERE import_id = ?</td><td>212ms</td><td>1.4k</td><td>CSV Cleanup</td><td><span class="status-badge failed">Investigate</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

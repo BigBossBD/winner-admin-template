@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Settings</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Workspace Settings</div>
+            <h2>Control billing, security, and workspace defaults</h2>
+            <p>Everything from organization details to key rotation and notification routing lives here, organized for daily operations.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Current Plan</div>
+              <div class="mt-1 font-heading text-2xl font-bold">Scale</div>
+              <div class="text-xs text-white/75">232 of 300 seats in use</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Security Score</div>
+              <div class="mt-1 font-heading text-2xl font-bold">92%</div>
+              <div class="text-xs text-white/75">MFA and audit logging enabled</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-4 grid gap-3 xl:grid-cols-12">
+        <div class="animate-in opacity-0 xl:col-span-7">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Organization Profile</h5><a href="#" class="text-[13px] font-semibold text-accent">Save Changes</a></div>
+            <div class="content-card-body">
+              <div class="grid gap-4 md:grid-cols-2">
+                <div>
+                  <label class="panel-label">Organization Name</label>
+                  <input class="panel-input" type="text" value="Winner TAM Studio">
+                </div>
+                <div>
+                  <label class="panel-label">Primary Domain</label>
+                  <input class="panel-input" type="text" value="winner.io">
+                </div>
+                <div>
+                  <label class="panel-label">Support Email</label>
+                  <input class="panel-input" type="email" value="support@winner.io">
+                </div>
+                <div>
+                  <label class="panel-label">Timezone</label>
+                  <select class="panel-select"><option>UTC +06:00 Dhaka</option><option>UTC +00:00 London</option><option>UTC -05:00 New York</option></select>
+                </div>
+                <div class="md:col-span-2">
+                  <label class="panel-label">Workspace Description</label>
+                  <textarea class="panel-textarea">Operational analytics, campaign orchestration, and team collaboration for the Winner TAM internal admin workspace.</textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 xl:col-span-5">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Security Controls</h5></div>
+            <div class="content-card-body">
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="badge-check"></span><span>Require MFA for admins</span></div><div class="toggle-switch active" role="switch" aria-label="Require MFA"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="shield"></span><span>Block new devices by default</span></div><div class="toggle-switch active" role="switch" aria-label="New devices"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="mail"></span><span>Email login alerts</span></div><div class="toggle-switch active" role="switch" aria-label="Login alerts"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="key-round"></span><span>Rotate API secrets automatically</span></div><div class="toggle-switch" role="switch" aria-label="Rotate secrets"></div></div>
+              <div class="mt-6 space-y-3">
+                <div class="surface-card">
+                  <div class="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">Last audit</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Security review completed on April 11, 2026. Only one medium-risk action remains open.</div>
+                </div>
+                <div class="surface-card">
+                  <div class="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">Next rotation</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Webhook signing key will rotate automatically in 3 days unless manually rotated earlier.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-4 grid gap-3 xl:grid-cols-12">
+        <div class="animate-in opacity-0 xl:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Notification Routing</h5></div>
+            <div class="content-card-body">
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="bell"></span><span>Payment Alerts</span></div><div class="toggle-switch active" role="switch" aria-label="Payment Alerts"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="triangle-alert"></span><span>Incident Escalations</span></div><div class="toggle-switch active" role="switch" aria-label="Incident Escalations"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="file-text"></span><span>Weekly Summary Email</span></div><div class="toggle-switch active" role="switch" aria-label="Weekly Summary"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="users"></span><span>Invite Acceptance Updates</span></div><div class="toggle-switch" role="switch" aria-label="Invite Acceptance"></div></div>
+              <div class="mt-6">
+                <label class="panel-label">Notification Email Alias</label>
+                <input class="panel-input" type="email" value="ops-alerts@winner.io">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 xl:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Billing & Seats</h5></div>
+            <div class="content-card-body">
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Plan Usage</div>
+                <div class="mt-2 flex items-end justify-between gap-3"><div class="font-heading text-[28px] font-bold">232 / 300</div><div class="text-xs text-accent">77% used</div></div>
+                <div class="mt-3 progress-bar-custom"><div class="progress-fill w-0" data-width="77%"></div></div>
+              </div>
+              <div class="mt-4 space-y-3">
+                <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Monthly Spend</span><strong>$4,820</strong></div><div class="mt-2 text-xs text-muted">Includes seat overages and premium automations.</div></div>
+                <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Next Invoice</span><strong>May 02</strong></div><div class="mt-2 text-xs text-muted">Primary card ends in 4821.</div></div>
+                <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Billing Contact</span><strong>finance@winner.io</strong></div><div class="mt-2 text-xs text-muted">Receives invoices and failed payment notifications.</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 xl:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Connected Services</h5></div>
+            <div class="content-card-body">
+              <div class="space-y-3">
+                <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Slack</span><span class="status-badge success">Connected</span></div><div class="mt-2 text-xs text-muted">Alerts are routed to `#winner-ops`.</div></div>
+                <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Stripe</span><span class="status-badge success">Connected</span></div><div class="mt-2 text-xs text-muted">Billing events synced every 5 minutes.</div></div>
+                <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">HubSpot</span><span class="status-badge pending">Review</span></div><div class="mt-2 text-xs text-muted">API token expires in 9 days.</div></div>
+                <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Notion</span><span class="status-badge failed">Disabled</span></div><div class="mt-2 text-xs text-muted">Sync paused after missing permissions.</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>API Keys & Webhooks</h5><a href="#" class="text-[13px] font-semibold text-accent">Generate New Key</a></div>
+          <div class="content-card-body p-0">
+            <div class="overflow-x-auto">
+              <table class="data-table">
+                <thead><tr><th>Name</th><th>Scope</th><th>Last Used</th><th>Rotation</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td class="font-semibold">production-public</td><td>Read / Write</td><td>12 min ago</td><td>Auto in 3 days</td><td><span class="status-badge success">Healthy</span></td></tr>
+                  <tr><td class="font-semibold">partner-export</td><td>Read Only</td><td>Yesterday</td><td>Manual</td><td><span class="status-badge pending">Review</span></td></tr>
+                  <tr><td class="font-semibold">webhook-orders</td><td>Webhook Secret</td><td>1 hour ago</td><td>Auto in 12 days</td><td><span class="status-badge success">Healthy</span></td></tr>
+                  <tr><td class="font-semibold">legacy-sync</td><td>Read / Write</td><td>7 days ago</td><td>Expired</td><td><span class="status-badge failed">Disabled</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

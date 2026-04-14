@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Breadcrumb</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Breadcrumb Patterns</div>
+            <h2>Clear page hierarchy without compromising the dashboard aesthetic</h2>
+            <p>Use these breadcrumb treatments for settings flows, data tools, long-form tables, and documentation-style pages where navigation context matters.</p>
+          </div>
+          <div class="rounded-[24px] border border-white/15 bg-white/10 p-4 backdrop-blur-sm lg:min-w-[360px]">
+            <nav aria-label="Breadcrumb preview">
+              <ol class="flex flex-wrap items-center gap-2 text-sm text-white/85">
+                <li><a href="../../index.html" class="inline-flex items-center gap-2 font-semibold text-white"><span class="icon" data-icon="house"></span>Dashboard</a></li>
+                <li class="opacity-70"><span class="icon" data-icon="chevron-right"></span></li>
+                <li><a href="./components.html" class="font-medium">Components</a></li>
+                <li class="opacity-70"><span class="icon" data-icon="chevron-right"></span></li>
+                <li class="font-semibold text-white">Breadcrumb</li>
+              </ol>
+            </nav>
+            <div class="mt-4 text-xs text-white/75">Ideal for page headers, panels, and nested settings screens.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="house"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Base</span></div><div class="stat-card-value">3</div><div class="stat-card-label">Core trail variants</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0891b2;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#0891b2;"><span class="icon" data-icon="chevron-right"></span></div><span class="stat-card-badge" style="background:rgba(6,182,212,0.1);color:#0891b2;">Responsive</span></div><div class="stat-card-value">1 line</div><div class="stat-card-label">Works in compact headers</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#d97706;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="layout-template"></span></div><span class="stat-card-badge" style="background:rgba(245,158,11,0.12);color:#d97706;">UI Kit</span></div><div class="stat-card-value">Card</div><div class="stat-card-label">Supports badges and actions</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#7c3aed;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(124,58,237,0.12);color:#7c3aed;"><span class="icon" data-icon="settings"></span></div><span class="stat-card-badge" style="background:rgba(124,58,237,0.12);color:#7c3aed;">Flows</span></div><div class="stat-card-value">Deep</div><div class="stat-card-label">Useful in settings and billing pages</div></div></div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-7">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Core Variants</h5><div class="text-[12px] text-muted">Minimal, icon-led, and badge-based trails.</div></div>
+            <div class="content-card-body space-y-4">
+              <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                <div class="mb-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">Basic</div>
+                <nav aria-label="Basic breadcrumb">
+                  <ol class="flex flex-wrap items-center gap-2 text-sm text-muted">
+                    <li><a href="../../index.html" class="font-medium text-text">Dashboard</a></li>
+                    <li class="opacity-60"><span class="icon" data-icon="chevron-right"></span></li>
+                    <li><a href="./database.html" class="font-medium text-text">Database</a></li>
+                    <li class="opacity-60"><span class="icon" data-icon="chevron-right"></span></li>
+                    <li class="font-semibold text-accent">Slow Queries</li>
+                  </ol>
+                </nav>
+              </div>
+              <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                <div class="mb-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">With Home Icon</div>
+                <nav aria-label="Icon breadcrumb">
+                  <ol class="flex flex-wrap items-center gap-2 text-sm text-muted">
+                    <li><a href="../../index.html" class="inline-flex items-center gap-2 font-medium text-text"><span class="icon" data-icon="house"></span>Home</a></li>
+                    <li class="opacity-60"><span class="icon" data-icon="chevron-right"></span></li>
+                    <li><a href="./settings.html" class="font-medium text-text">Workspace</a></li>
+                    <li class="opacity-60"><span class="icon" data-icon="chevron-right"></span></li>
+                    <li><a href="#" class="font-medium text-text">Security</a></li>
+                    <li class="opacity-60"><span class="icon" data-icon="chevron-right"></span></li>
+                    <li class="font-semibold text-accent">API Keys</li>
+                  </ol>
+                </nav>
+              </div>
+              <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                <div class="mb-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">Context Badge</div>
+                <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                  <nav aria-label="Status breadcrumb">
+                    <ol class="flex flex-wrap items-center gap-2 text-sm text-muted">
+                      <li><a href="../../analytics.html" class="font-medium text-text">Analytics</a></li>
+                      <li class="opacity-60"><span class="icon" data-icon="chevron-right"></span></li>
+                      <li><a href="#" class="font-medium text-text">Funnels</a></li>
+                      <li class="opacity-60"><span class="icon" data-icon="chevron-right"></span></li>
+                      <li class="font-semibold text-accent">Retention Cohorts</li>
+                    </ol>
+                  </nav>
+                  <span class="inline-flex items-center gap-2 rounded-full bg-accent/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-accent"><span class="icon text-[12px]" data-icon="badge-check"></span>Published</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-5">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Header Composition</h5></div>
+            <div class="content-card-body space-y-4">
+              <div class="rounded-[26px] border p-5" style="border-color:var(--border);background:linear-gradient(135deg,var(--bg-card-hover),rgba(13,148,136,0.08));">
+                <nav aria-label="Header breadcrumb">
+                  <ol class="flex flex-wrap items-center gap-2 text-[13px] text-muted">
+                    <li><a href="../../index.html" class="font-medium text-text">Dashboard</a></li>
+                    <li class="opacity-60"><span class="icon" data-icon="chevron-right"></span></li>
+                    <li><a href="./invoice.html" class="font-medium text-text">Invoices</a></li>
+                    <li class="opacity-60"><span class="icon" data-icon="chevron-right"></span></li>
+                    <li class="font-semibold text-accent">INV-2048</li>
+                  </ol>
+                </nav>
+                <h3 class="mt-4 font-heading text-[28px] font-extrabold text-text">Invoice detail header</h3>
+                <p class="mt-3 text-[14px] leading-7 text-muted">Breadcrumbs work best when they sit above the page title and remain low-noise compared to the hero copy.</p>
+                <div class="mt-5 flex flex-wrap gap-3">
+                  <button class="rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white">Primary Action</button>
+                  <button class="rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);">Secondary Action</button>
+                </div>
+              </div>
+              <div class="rounded-[22px] border p-5" style="border-color:var(--border);background:var(--bg-card-hover);">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Guidelines</div>
+                <ul class="mt-4 space-y-3 text-[13px] leading-6 text-text">
+                  <li>Keep the final crumb unlinked and visually strongest.</li>
+                  <li>Use icon-based home nodes sparingly on dense admin pages.</li>
+                  <li>Reserve badges for stateful screens like invoices, reviews, and releases.</li>
+                  <li>Do not let breadcrumbs compete with page tabs or dense filters.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>Suggested Use Cases</h5><div class="text-[12px] text-muted">Where breadcrumb patterns add real value in the template.</div></div>
+          <div class="content-card-body p-0">
+            <div class="overflow-x-auto">
+              <table class="data-table">
+                <thead><tr><th>Screen Type</th><th>Example Path</th><th>Why It Helps</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td class="font-semibold">Settings</td><td>Workspace / Security / API Keys</td><td>Clarifies depth inside multistep control panels.</td><td><span class="status-badge success">Recommended</span></td></tr>
+                  <tr><td class="font-semibold">Billing</td><td>Invoices / 2026 / INV-2048</td><td>Keeps long-form transaction pages oriented.</td><td><span class="status-badge success">Recommended</span></td></tr>
+                  <tr><td class="font-semibold">Data Tools</td><td>Database / Performance / Slow Queries</td><td>Provides fast context when screens look similar.</td><td><span class="status-badge pending">Useful</span></td></tr>
+                  <tr><td class="font-semibold">Dashboard Home</td><td>Dashboard</td><td>Usually unnecessary on top-level landing pages.</td><td><span class="status-badge failed">Avoid</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Sweet Alert</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Sweet Alert Style</div>
+            <h2>Centered success, warning, and error dialogs for high-signal feedback</h2>
+            <p>These prompts are useful for session outcomes, destructive confirmations, or one-step notices that deserve more attention than an inline banner.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Dialog Types</div>
+              <div class="mt-1 font-heading text-2xl font-bold">4</div>
+              <div class="text-xs text-white/75">Success, warning, error, and info</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Reuse</div>
+              <div class="mt-1 font-heading text-2xl font-bold">Shared</div>
+              <div class="text-xs text-white/75">Powered by the same custom modal system</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#16a34a;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon" data-icon="badge-check"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Done</span></div><div class="stat-card-value">Success</div><div class="stat-card-label">For completed actions</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#d97706;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="bell"></span></div><span class="stat-card-badge" style="background:rgba(245,158,11,0.12);color:#d97706;">Careful</span></div><div class="stat-card-value">Warning</div><div class="stat-card-label">For risky decisions</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#dc2626;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(239,68,68,0.1);color:#dc2626;"><span class="icon" data-icon="triangle-alert"></span></div><span class="stat-card-badge" style="background:rgba(239,68,68,0.1);color:#dc2626;">Stop</span></div><div class="stat-card-value">Error</div><div class="stat-card-label">For hard failures</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0891b2;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#0891b2;"><span class="icon" data-icon="circle-alert"></span></div><span class="stat-card-badge" style="background:rgba(6,182,212,0.1);color:#0891b2;">Heads Up</span></div><div class="stat-card-value">Info</div><div class="stat-card-label">For session notices</div></div></div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-8">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Open Sweet Alert Examples</h5><div class="text-[12px] text-muted">Each action opens a SweetAlert-style modal built with the shared custom dialog system.</div></div>
+            <div class="content-card-body">
+              <div class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+                <div class="surface-card">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Success</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Use after saves, publishes, or completed imports.</div>
+                  <button class="mt-4 w-full rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white" data-modal-open="session-success">Open Success</button>
+                </div>
+                <div class="surface-card">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Warning</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Use before destructive or expensive actions continue.</div>
+                  <button class="mt-4 w-full rounded-lg bg-warning px-4 py-2.5 text-sm font-semibold text-white" data-modal-open="session-warning">Open Warning</button>
+                </div>
+                <div class="surface-card">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Error</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Use when the workflow is blocked and needs user action.</div>
+                  <button class="mt-4 w-full rounded-lg bg-danger px-4 py-2.5 text-sm font-semibold text-white" data-modal-open="session-error">Open Error</button>
+                </div>
+                <div class="surface-card">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Info</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Use for quiet confirmations and lifecycle notices.</div>
+                  <button class="mt-4 w-full rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);" data-modal-open="session-info">Open Info</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>When To Use</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Success</div>
+                <div class="mt-2 text-[15px] font-semibold">After a meaningful completion</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Use when the user needs a clear sense of completion, not just a silent state change.</p>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Warning & Error</div>
+                <div class="mt-2 text-[15px] font-semibold">For interruption-level feedback</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">If a banner is enough, don’t open a dialog. Reserve these for decisions and blockers that matter.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-7">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Positioned Toast Messages</h5><div class="text-[12px] text-muted">Auto-closing flash notifications for top/bottom left/right placement.</div></div>
+            <div class="content-card-body">
+              <div class="grid gap-3 md:grid-cols-2">
+                <div class="surface-card">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Top Right</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Classic post-save confirmation.</div>
+                  <button class="mt-4 w-full rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white" data-toast-trigger data-toast-variant="success" data-toast-position="top-right" data-toast-title="Product update success" data-toast-message="The product details were updated and published successfully." data-toast-meta="Auto closes in 3.2s" data-toast-duration="3200">Show Top Right</button>
+                </div>
+                <div class="surface-card">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Top Left</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Useful when you want the toast closer to the content area.</div>
+                  <button class="mt-4 w-full rounded-lg border px-4 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);" data-toast-trigger data-toast-variant="info" data-toast-position="top-left" data-toast-title="Import started" data-toast-message="Your CSV import is processing in the background." data-toast-meta="Background queue" data-toast-duration="3600">Show Top Left</button>
+                </div>
+                <div class="surface-card">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Bottom Right</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Good for warnings that should stay visible near the edge.</div>
+                  <button class="mt-4 w-full rounded-lg bg-warning px-4 py-2.5 text-sm font-semibold text-white" data-toast-trigger data-toast-variant="warning" data-toast-position="bottom-right" data-toast-title="Billing method expires soon" data-toast-message="Update your card before April 26 to avoid renewal issues." data-toast-meta="Payment reminder" data-toast-duration="4200">Show Bottom Right</button>
+                </div>
+                <div class="surface-card">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Bottom Left</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Useful for errors after redirect or validation failure.</div>
+                  <button class="mt-4 w-full rounded-lg bg-danger px-4 py-2.5 text-sm font-semibold text-white" data-toast-trigger data-toast-variant="danger" data-toast-position="bottom-left" data-toast-title="Something went wrong" data-toast-message="We couldn’t save the product because the SKU is already in use." data-toast-meta="Form submit failed" data-toast-duration="4600">Show Bottom Left</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-5">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Redirect Simulation</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">After Redirect / Submit</div>
+                <div class="mt-2 text-[15px] font-semibold">Open the page with toast query params</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">This simulates the common Laravel flow where a redirect returns with a success or error flash message.</p>
+                <div class="mt-4 grid gap-2">
+                  <a href="./sweet-alert.html?toast=success&toast_position=top-right&toast_title=Product%20update%20success&toast_message=The%20product%20was%20saved%20and%20published.&toast_meta=Redirect%20feedback&toast_duration=3200" class="rounded-lg bg-accent px-4 py-2.5 text-center text-sm font-semibold text-white">Simulate Success Redirect</a>
+                  <a href="./sweet-alert.html?toast=danger&toast_position=bottom-right&toast_title=Something%20went%20wrong&toast_message=The%20request%20failed%20because%20the%20slug%20already%20exists.&toast_meta=Redirect%20feedback&toast_duration=4600" class="rounded-lg bg-danger px-4 py-2.5 text-center text-sm font-semibold text-white">Simulate Error Redirect</a>
+                </div>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Laravel Ready Later</div>
+                <div class="mt-2 text-[15px] font-semibold">Runtime supports hidden session nodes too</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">When you move this into Laravel, render a hidden element with `data-session-toast` and the toast details after redirect, and the shared JS will show it automatically.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div class="modal-overlay" id="modalOverlay"></div>
+
+  <div class="modal-panel max-w-md" id="modal-session-success" role="dialog" aria-modal="true" aria-labelledby="sessionSuccessTitle">
+    <div class="modal-body">
+      <div class="swal-card">
+        <div class="swal-icon success"><span class="icon" data-icon="badge-check"></span></div>
+        <h3 id="sessionSuccessTitle" class="swal-title">Saved Successfully</h3>
+        <p class="swal-text">The workspace profile, contact defaults, and invoice footer settings were saved and are live now.</p>
+        <div class="swal-note">Session success message</div>
+        <div class="swal-actions">
+          <button class="rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white" data-modal-close>Continue</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-panel max-w-md" id="modal-session-warning" role="dialog" aria-modal="true" aria-labelledby="sessionWarningTitle">
+    <div class="modal-body">
+      <div class="swal-card">
+        <div class="swal-icon warning"><span class="icon" data-icon="bell"></span></div>
+        <h3 id="sessionWarningTitle" class="swal-title">Proceed With Caution?</h3>
+        <p class="swal-text">Publishing now will overwrite the current live campaign schedule and notify all assigned reviewers.</p>
+        <div class="swal-note">Warning confirmation</div>
+        <div class="swal-actions">
+          <button class="rounded-lg border px-5 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);" data-modal-close>Cancel</button>
+          <button class="rounded-lg bg-warning px-5 py-2.5 text-sm font-semibold text-white" data-modal-close>Yes, Publish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-panel max-w-md" id="modal-session-error" role="dialog" aria-modal="true" aria-labelledby="sessionErrorTitle">
+    <div class="modal-body">
+      <div class="swal-card">
+        <div class="swal-icon error"><span class="icon" data-icon="triangle-alert"></span></div>
+        <h3 id="sessionErrorTitle" class="swal-title">Publish Failed</h3>
+        <p class="swal-text">We couldn’t complete the action because the sender domain is unverified and two required fields are still empty.</p>
+        <div class="swal-note">Error session state</div>
+        <div class="swal-actions">
+          <button class="rounded-lg border px-5 py-2.5 text-sm font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);" data-modal-close>Dismiss</button>
+          <button class="rounded-lg bg-danger px-5 py-2.5 text-sm font-semibold text-white" data-modal-close>Fix Issues</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-panel max-w-md" id="modal-session-info" role="dialog" aria-modal="true" aria-labelledby="sessionInfoTitle">
+    <div class="modal-body">
+      <div class="swal-card">
+        <div class="swal-icon info"><span class="icon" data-icon="circle-alert"></span></div>
+        <h3 id="sessionInfoTitle" class="swal-title">Background Sync Started</h3>
+        <p class="swal-text">The import is processing in the background. You can safely move to another page and check notifications for the result.</p>
+        <div class="swal-note">Informational session alert</div>
+        <div class="swal-actions">
+          <button class="rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white" data-modal-close>Understood</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Alerts</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Alert Center</div>
+            <h2>System messages, warnings, and success states that stay readable</h2>
+            <p>Use these patterns for maintenance notices, policy prompts, payment issues, and operational events without relying on Bootstrap alert classes.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Critical Channels</div>
+              <div class="mt-1 font-heading text-2xl font-bold">3</div>
+              <div class="text-xs text-white/75">Payments, auth, and queue health</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Muted Notices</div>
+              <div class="mt-1 font-heading text-2xl font-bold">11</div>
+              <div class="text-xs text-white/75">Non-blocking prompts hidden for this week</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#16a34a;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon" data-icon="badge-check"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Healthy</span></div><div class="stat-card-value">94%</div><div class="stat-card-label">Delivery Success</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0891b2;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#0891b2;"><span class="icon" data-icon="circle-alert"></span></div><span class="stat-card-badge" style="background:rgba(6,182,212,0.1);color:#0891b2;">Info</span></div><div class="stat-card-value">18</div><div class="stat-card-label">Advisory Notices</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#d97706;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="bell"></span></div><span class="stat-card-badge" style="background:rgba(245,158,11,0.12);color:#d97706;">Review</span></div><div class="stat-card-value">7</div><div class="stat-card-label">Threshold Alerts</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#dc2626;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(239,68,68,0.1);color:#dc2626;"><span class="icon" data-icon="triangle-alert"></span></div><span class="stat-card-badge" style="background:rgba(239,68,68,0.1);color:#dc2626;">Urgent</span></div><div class="stat-card-value">2</div><div class="stat-card-label">Blocking Incidents</div></div></div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-8">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Alert Variants</h5><div class="text-[12px] text-muted">Success, info, warning, and critical states with reusable styling.</div></div>
+            <div class="content-card-body">
+              <div class="grid gap-3 md:grid-cols-2">
+                <div class="alert-banner success">
+                  <div class="alert-banner-icon"><span class="icon" data-icon="badge-check"></span></div>
+                  <div class="alert-banner-content">
+                    <div class="alert-banner-title">Deployment finished successfully</div>
+                    <div class="alert-banner-text">The `v1.4.0` rollout passed smoke tests and all job queues recovered within 40 seconds.</div>
+                    <div class="alert-banner-actions">
+                      <button class="rounded-lg bg-accent px-3.5 py-2 text-xs font-semibold text-white">View Release</button>
+                      <button class="rounded-lg border px-3.5 py-2 text-xs font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);">Acknowledge</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="alert-banner info">
+                  <div class="alert-banner-icon"><span class="icon" data-icon="circle-alert"></span></div>
+                  <div class="alert-banner-content">
+                    <div class="alert-banner-title">Planned maintenance window</div>
+                    <div class="alert-banner-text">Background billing reconciliation will run on April 15 at 02:00 UTC. No storefront downtime is expected.</div>
+                    <div class="alert-banner-actions">
+                      <button class="rounded-lg bg-accent px-3.5 py-2 text-xs font-semibold text-white">Share Notice</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="alert-banner warning">
+                  <div class="alert-banner-icon"><span class="icon" data-icon="bell"></span></div>
+                  <div class="alert-banner-content">
+                    <div class="alert-banner-title">Retry queue is trending upward</div>
+                    <div class="alert-banner-text">Payment webhooks are still passing, but retry depth increased by 23% in the last 30 minutes.</div>
+                    <div class="alert-banner-actions">
+                      <button class="rounded-lg border px-3.5 py-2 text-xs font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);">Open Queue</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="alert-banner danger">
+                  <div class="alert-banner-icon"><span class="icon" data-icon="triangle-alert"></span></div>
+                  <div class="alert-banner-content">
+                    <div class="alert-banner-title">Suspicious login attempts detected</div>
+                    <div class="alert-banner-text">Eight failed admin login attempts originated from a new IP range in the past six minutes.</div>
+                    <div class="alert-banner-actions">
+                      <button class="rounded-lg bg-danger px-3.5 py-2 text-xs font-semibold text-white">Lock Session</button>
+                      <button class="rounded-lg border px-3.5 py-2 text-xs font-semibold text-text" style="border-color:var(--border);background:var(--bg-card);">Review Logs</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Usage Notes</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Success</div>
+                <div class="mt-2 text-[15px] font-semibold">Use after completed actions</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Deployments, saves, imports, and approvals should feel calm and final, not loud.</p>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Warning</div>
+                <div class="mt-2 text-[15px] font-semibold">Use before failure happens</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Thresholds, expiring billing methods, and quota usage belong here before they become incidents.</p>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Critical</div>
+                <div class="mt-2 text-[15px] font-semibold">Reserve for urgent blockers</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Only use destructive tone when operators truly need to interrupt their current workflow.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-7">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Inline Notice Stack</h5><a href="#" class="text-[13px] font-semibold text-accent">View Policy</a></div>
+            <div class="content-card-body space-y-3">
+              <div class="alert-banner info">
+                <div class="alert-banner-icon"><span class="icon" data-icon="circle-alert"></span></div>
+                <div class="alert-banner-content">
+                  <div class="alert-banner-title">Email sending reputation note</div>
+                  <div class="alert-banner-text">Warmup traffic is stable. Keep transactional and promotional segments separated for the next 72 hours.</div>
+                </div>
+              </div>
+              <div class="alert-banner warning">
+                <div class="alert-banner-icon"><span class="icon" data-icon="bell"></span></div>
+                <div class="alert-banner-content">
+                  <div class="alert-banner-title">Two channels still missing escalation contacts</div>
+                  <div class="alert-banner-text">Assign on-call owners for `Fraud Review` and `Billing Retries` before Friday's maintenance freeze.</div>
+                </div>
+              </div>
+              <div class="alert-banner success">
+                <div class="alert-banner-icon"><span class="icon" data-icon="badge-check"></span></div>
+                <div class="alert-banner-content">
+                  <div class="alert-banner-title">Support queue recovered</div>
+                  <div class="alert-banner-text">Median first-response time fell back under six minutes after staffing adjustments.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-5">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Recent Alert Log</h5></div>
+            <div class="content-card-body p-0">
+              <div class="overflow-x-auto">
+                <table class="data-table">
+                  <thead><tr><th>Channel</th><th>Event</th><th>Time</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td class="font-semibold">Payments</td><td>Retry threshold crossed</td><td>08:42</td><td><span class="status-badge pending">Watch</span></td></tr>
+                    <tr><td class="font-semibold">Auth</td><td>Login anomaly flagged</td><td>08:36</td><td><span class="status-badge failed">Critical</span></td></tr>
+                    <tr><td class="font-semibold">Email</td><td>Reputation note issued</td><td>08:14</td><td><span class="status-badge pending">Advisory</span></td></tr>
+                    <tr><td class="font-semibold">Queues</td><td>Webhook backlog cleared</td><td>07:58</td><td><span class="status-badge success">Resolved</span></td></tr>
+                    <tr><td class="font-semibold">Support</td><td>SLA restored</td><td>07:20</td><td><span class="status-badge success">Resolved</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

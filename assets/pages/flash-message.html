@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Flash Messages</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Flash Feedback</div>
+            <h2>Short-lived confirmations and errors that don’t feel disposable</h2>
+            <p>These patterns cover post-save confirmations, validation summaries, background sync notices, and dismissible in-app flash states.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Visible Messages</div>
+              <div class="mt-1 font-heading text-2xl font-bold">7</div>
+              <div class="text-xs text-white/75">Across save, sync, and billing contexts</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Dismissible</div>
+              <div class="mt-1 font-heading text-2xl font-bold">Yes</div>
+              <div class="text-xs text-white/75">Smooth removal with shared JS handler</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-7">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Stacked Flash Messages</h5><div class="text-[12px] text-muted">Click the close buttons to dismiss individual messages.</div></div>
+            <div class="content-card-body">
+              <div class="flash-stack">
+                <div class="flash-card success dismissible-message">
+                  <button class="message-close" data-dismiss-message aria-label="Dismiss message"><span class="icon" data-icon="x"></span></button>
+                  <div class="flash-card-head">
+                    <div class="flash-card-icon" style="background:rgba(34,197,94,0.12);color:#16a34a;"><span class="icon" data-icon="badge-check"></span></div>
+                    <div>
+                      <div class="flash-card-title">Workspace settings were saved</div>
+                      <div class="flash-card-text">Brand colors, locale defaults, and invoice footer options were updated successfully.</div>
+                      <div class="flash-card-meta">Saved just now</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flash-card info dismissible-message">
+                  <button class="message-close" data-dismiss-message aria-label="Dismiss message"><span class="icon" data-icon="x"></span></button>
+                  <div class="flash-card-head">
+                    <div class="flash-card-icon" style="background:rgba(6,182,212,0.12);color:#0891b2;"><span class="icon" data-icon="circle-alert"></span></div>
+                    <div>
+                      <div class="flash-card-title">Import is still processing in the background</div>
+                      <div class="flash-card-text">You can leave this page. We’ll notify you when the final 183 records are normalized and ready.</div>
+                      <div class="flash-card-meta">Queue depth: 2 jobs</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flash-card warning dismissible-message">
+                  <button class="message-close" data-dismiss-message aria-label="Dismiss message"><span class="icon" data-icon="x"></span></button>
+                  <div class="flash-card-head">
+                    <div class="flash-card-icon" style="background:rgba(245,158,11,0.12);color:#d97706;"><span class="icon" data-icon="bell"></span></div>
+                    <div>
+                      <div class="flash-card-title">Card on file expires in 12 days</div>
+                      <div class="flash-card-text">Update billing before April 26 to prevent service interruptions during the next renewal cycle.</div>
+                      <div class="flash-card-meta">Billing warning</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flash-card danger dismissible-message">
+                  <button class="message-close" data-dismiss-message aria-label="Dismiss message"><span class="icon" data-icon="x"></span></button>
+                  <div class="flash-card-head">
+                    <div class="flash-card-icon" style="background:rgba(239,68,68,0.12);color:#dc2626;"><span class="icon" data-icon="triangle-alert"></span></div>
+                    <div>
+                      <div class="flash-card-title">Two required fields are missing</div>
+                      <div class="flash-card-text">Please add a sender domain and a reply-to address before publishing this campaign.</div>
+                      <div class="flash-card-meta">Validation failed</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-5">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Guidance</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Good Flash Copy</div>
+                <div class="mt-2 text-[15px] font-semibold">Say what happened and what comes next</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Success messages should confirm completion. Error messages should tell the user what to fix next.</p>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Avoid</div>
+                <div class="mt-2 text-[15px] font-semibold">Generic “Something went wrong” text</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">If the user can act, say exactly what they need to change. If they can’t, explain what the system is doing.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-6">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Form Feedback States</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="flash-card success">
+                <div class="flash-card-head">
+                  <div class="flash-card-icon" style="background:rgba(34,197,94,0.12);color:#16a34a;"><span class="icon" data-icon="badge-check"></span></div>
+                  <div>
+                    <div class="flash-card-title">Profile updated successfully</div>
+                    <div class="flash-card-text">Your display name, timezone, and notification preferences are now active.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="flash-card danger">
+                <div class="flash-card-head">
+                  <div class="flash-card-icon" style="background:rgba(239,68,68,0.12);color:#dc2626;"><span class="icon" data-icon="triangle-alert"></span></div>
+                  <div>
+                    <div class="flash-card-title">We couldn’t publish this campaign</div>
+                    <div class="flash-card-text">The subject line is empty, and the selected audience segment has no verified sender domain.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-6">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Toast-Like Stream</h5><a href="#" class="text-[13px] font-semibold text-accent">Clear All</a></div>
+            <div class="content-card-body space-y-3">
+              <div class="surface-card">
+                <div class="flex items-start gap-3">
+                  <div class="flash-card-icon" style="background:rgba(34,197,94,0.12);color:#16a34a;"><span class="icon" data-icon="badge-check"></span></div>
+                  <div><div class="text-[14px] font-semibold">CSV export queued</div><div class="mt-1 text-[13px] leading-6 text-muted">A download link will appear in notifications when the file is ready.</div></div>
+                </div>
+              </div>
+              <div class="surface-card">
+                <div class="flex items-start gap-3">
+                  <div class="flash-card-icon" style="background:rgba(6,182,212,0.12);color:#0891b2;"><span class="icon" data-icon="circle-alert"></span></div>
+                  <div><div class="text-[14px] font-semibold">Background sync resumed</div><div class="mt-1 text-[13px] leading-6 text-muted">Records delayed during the outage are being processed now.</div></div>
+                </div>
+              </div>
+              <div class="surface-card">
+                <div class="flex items-start gap-3">
+                  <div class="flash-card-icon" style="background:rgba(245,158,11,0.12);color:#d97706;"><span class="icon" data-icon="bell"></span></div>
+                  <div><div class="text-[14px] font-semibold">Trial ends soon</div><div class="mt-1 text-[13px] leading-6 text-muted">Upgrade before April 20 to keep your automation rules active.</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-8">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Auto-Close Toast Positions</h5><div class="text-[12px] text-muted">Use for redirect feedback, post-submit notices, and short-lived confirmations.</div></div>
+            <div class="content-card-body">
+              <div class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+                <button class="surface-card text-left transition-all duration-300 hover:-translate-y-0.5" data-toast-trigger data-toast-variant="success" data-toast-position="top-right" data-toast-title="Product update success" data-toast-message="Your product details were updated and published." data-toast-meta="Top right" data-toast-duration="3200">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Top Right</div>
+                  <div class="mt-2 text-[14px] font-semibold">Success Redirect</div>
+                  <div class="mt-2 text-[13px] leading-6 text-muted">Classic save confirmation.</div>
+                </button>
+                <button class="surface-card text-left transition-all duration-300 hover:-translate-y-0.5" data-toast-trigger data-toast-variant="info" data-toast-position="top-left" data-toast-title="Import started" data-toast-message="The CSV import is processing in the background." data-toast-meta="Top left" data-toast-duration="3600">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Top Left</div>
+                  <div class="mt-2 text-[14px] font-semibold">Info Notice</div>
+                  <div class="mt-2 text-[13px] leading-6 text-muted">Quiet lifecycle update.</div>
+                </button>
+                <button class="surface-card text-left transition-all duration-300 hover:-translate-y-0.5" data-toast-trigger data-toast-variant="warning" data-toast-position="bottom-right" data-toast-title="Plan renewal soon" data-toast-message="Update billing before the next cycle to avoid service interruption." data-toast-meta="Bottom right" data-toast-duration="4200">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Bottom Right</div>
+                  <div class="mt-2 text-[14px] font-semibold">Warning Reminder</div>
+                  <div class="mt-2 text-[13px] leading-6 text-muted">Billing or quota prompt.</div>
+                </button>
+                <button class="surface-card text-left transition-all duration-300 hover:-translate-y-0.5" data-toast-trigger data-toast-variant="danger" data-toast-position="bottom-left" data-toast-title="Something went wrong" data-toast-message="We couldn’t complete the request because one required field is missing." data-toast-meta="Bottom left" data-toast-duration="4600">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Bottom Left</div>
+                  <div class="mt-2 text-[14px] font-semibold">Error Feedback</div>
+                  <div class="mt-2 text-[13px] leading-6 text-muted">Form submit failure.</div>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="animate-in opacity-0 lg:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Recommended Use</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">After Redirect</div>
+                <div class="mt-2 text-[15px] font-semibold">Show one concise toast</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Keep it short, specific, and temporary. The user should understand the result in one glance.</p>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Failure Cases</div>
+                <div class="mt-2 text-[15px] font-semibold">Pair the toast with inline errors when needed</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">A toast can announce the failure, but the form should still explain which field or rule caused it.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

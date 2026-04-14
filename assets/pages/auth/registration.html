@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Registration</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <main class="min-h-screen bg-bg px-4 py-6 transition-colors duration-300">
+    <div class="mx-auto flex min-h-[calc(100vh-48px)] max-w-6xl flex-col justify-between gap-8">
+      <div class="flex items-center justify-between">
+        <a href="../../../index.html" class="brand"><span class="icon" data-icon="badge-check"></span><span>Winner TAM</span></a>
+        <button class="topbar-btn" id="darkModeToggle" aria-label="Toggle dark mode"><span class="icon" id="darkModeToggleIcon" data-icon="moon"></span></button>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-2 lg:items-center">
+        <div class="animate-in opacity-0">
+          <div class="max-w-xl">
+            <div class="mb-3 inline-flex rounded-full bg-accent/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.22em] text-accent">Get Started</div>
+            <h1 class="font-heading text-4xl font-extrabold tracking-[-0.04em] text-text sm:text-5xl">Create a new admin account</h1>
+            <p class="mt-4 text-[15px] leading-7 text-muted">Provision a workspace user with the right role, security defaults, and team access in one flow.</p>
+            <div class="mt-8 space-y-3">
+              <div class="surface-card"><div class="font-semibold text-text">Workspace-ready roles</div><div class="mt-1 text-[13px] text-muted">Assign owners, managers, or members during onboarding.</div></div>
+              <div class="surface-card"><div class="font-semibold text-text">Security-first setup</div><div class="mt-1 text-[13px] text-muted">Require password + MFA enrollment before first login.</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0">
+          <div class="mx-auto max-w-md rounded-[28px] border bg-card p-7 shadow-lg" style="border-color:var(--border);">
+            <div class="mb-6">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-muted">Create account</div>
+              <h2 class="mt-2 font-heading text-[28px] font-extrabold text-text">Registration</h2>
+              <p class="mt-2 text-[13px] text-muted">Fill in the details below to create a new workspace user.</p>
+            </div>
+            <div class="space-y-4">
+              <div><label class="panel-label">Full Name</label><input class="panel-input" type="text" placeholder="Nadia Patel"></div>
+              <div><label class="panel-label">Email Address</label><input class="panel-input" type="email" placeholder="nadia@winner.io"></div>
+              <div><label class="panel-label">Role</label><select class="panel-select"><option>Member</option><option>Manager</option><option>Admin</option></select></div>
+              <div><label class="panel-label">Password</label><input class="panel-input" type="password" placeholder="Choose a secure password"></div>
+              <div><label class="panel-label">Confirm Password</label><input class="panel-input" type="password" placeholder="Confirm your password"></div>
+              <button class="w-full rounded-lg bg-accent px-4 py-3 text-sm font-semibold text-white">Create Account</button>
+            </div>
+            <div class="mt-6 flex items-center justify-between text-sm text-muted">
+              <a href="./login.html" class="inline-flex items-center gap-2 font-semibold text-text"><span class="icon" data-icon="arrow-left"></span>Back to login</a>
+              <a href="../../../index.html" class="font-semibold text-accent">Open dashboard</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

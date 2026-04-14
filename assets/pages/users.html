@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Users</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">User Directory</div>
+            <h2>People, permissions, and workspace health</h2>
+            <p>Manage customer accounts, team roles, invites, and access posture across the entire workspace without leaving the admin panel.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Active Members</div>
+              <div class="mt-1 font-heading text-2xl font-bold">2,481</div>
+              <div class="text-xs text-white/75">92% weekly workspace retention</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Pending Invites</div>
+              <div class="mt-1 font-heading text-2xl font-bold">84</div>
+              <div class="text-xs text-white/75">14 expiring in the next 48 hours</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-4 grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0">
+          <div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="users"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon text-[9px]" data-icon="arrow-up"></span> 7.9%</span></div><div class="stat-card-value">12,840</div><div class="stat-card-label">Customer Accounts</div></div>
+        </div>
+        <div class="animate-in opacity-0">
+          <div class="stat-card" style="--card-accent:#06b6d4;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#06b6d4;"><span class="icon" data-icon="user-plus"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon text-[9px]" data-icon="arrow-up"></span> 5.4%</span></div><div class="stat-card-value">684</div><div class="stat-card-label">New This Month</div></div>
+        </div>
+        <div class="animate-in opacity-0">
+          <div class="stat-card" style="--card-accent:#f59e0b;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="settings"></span></div><span class="stat-card-badge" style="background:rgba(239,68,68,0.1);color:#dc2626;"><span class="icon text-[9px]" data-icon="arrow-down"></span> 1.8%</span></div><div class="stat-card-value">17</div><div class="stat-card-label">Permission Issues</div></div>
+        </div>
+        <div class="animate-in opacity-0">
+          <div class="stat-card" style="--card-accent:#8b5cf6;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(139,92,246,0.1);color:#7c3aed;"><span class="icon" data-icon="badge-check"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon text-[9px]" data-icon="arrow-up"></span> 93.6%</span></div><div class="stat-card-value">94%</div><div class="stat-card-label">Invite Acceptance</div></div>
+        </div>
+      </section>
+
+      <section class="mb-4 grid gap-3 xl:grid-cols-12">
+        <div class="animate-in opacity-0 xl:col-span-8">
+          <div class="content-card">
+            <div class="content-card-header">
+              <div>
+                <h5>User Directory</h5>
+                <div class="mt-1 text-xs text-muted">Workspace members, customers, and role assignments.</div>
+              </div>
+              <a href="#" class="text-[13px] font-semibold text-accent">Export Users</a>
+            </div>
+            <div class="content-card-body">
+              <div class="mb-5 grid gap-3 md:grid-cols-3">
+                <div>
+                  <label class="panel-label">Search</label>
+                  <input class="panel-input" type="text" placeholder="Search by name or email">
+                </div>
+                <div>
+                  <label class="panel-label">Role</label>
+                  <select class="panel-select"><option>All Roles</option><option>Admin</option><option>Manager</option><option>Member</option></select>
+                </div>
+                <div>
+                  <label class="panel-label">Status</label>
+                  <select class="panel-select"><option>All Statuses</option><option>Active</option><option>Invited</option><option>Suspended</option></select>
+                </div>
+              </div>
+            </div>
+            <div class="content-card-body p-0">
+              <div class="overflow-x-auto">
+                <table class="data-table">
+                  <thead><tr><th>User</th><th>Role</th><th>Team</th><th>Last Active</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td><div class="flex items-center gap-3"><div class="team-avatar" style="background:linear-gradient(135deg,#60a5fa,#3b82f6);">MC</div><div><div class="font-semibold">Mike Chen</div><div class="text-xs text-muted">mike@winner.io</div></div></div></td><td>Admin</td><td>Platform</td><td>3 min ago</td><td><span class="status-badge success">Active</span></td></tr>
+                    <tr><td><div class="flex items-center gap-3"><div class="team-avatar" style="background:linear-gradient(135deg,#f472b6,#ec4899);">SJ</div><div><div class="font-semibold">Sarah Johnson</div><div class="text-xs text-muted">sarah@winner.io</div></div></div></td><td>Manager</td><td>Growth</td><td>18 min ago</td><td><span class="status-badge success">Active</span></td></tr>
+                    <tr><td><div class="flex items-center gap-3"><div class="team-avatar" style="background:linear-gradient(135deg,#34d399,#10b981);">LN</div><div><div class="font-semibold">Lara Nguyen</div><div class="text-xs text-muted">lara@winner.io</div></div></div></td><td>Member</td><td>Support</td><td>1 hour ago</td><td><span class="status-badge pending">Invited</span></td></tr>
+                    <tr><td><div class="flex items-center gap-3"><div class="team-avatar" style="background:linear-gradient(135deg,#fbbf24,#f59e0b);">RO</div><div><div class="font-semibold">Ramon Ortiz</div><div class="text-xs text-muted">ramon@winner.io</div></div></div></td><td>Member</td><td>Sales</td><td>Yesterday</td><td><span class="status-badge success">Active</span></td></tr>
+                    <tr><td><div class="flex items-center gap-3"><div class="team-avatar" style="background:linear-gradient(135deg,#f87171,#ef4444);">AK</div><div><div class="font-semibold">Ava Kim</div><div class="text-xs text-muted">ava@winner.io</div></div></div></td><td>Manager</td><td>Finance</td><td>2 days ago</td><td><span class="status-badge failed">Review</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 xl:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Segment Health</h5></div>
+            <div class="content-card-body">
+              <div class="progress-item"><div class="progress-item-header"><span>Enterprise Accounts</span><strong>78%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="78%"></div></div></div>
+              <div class="progress-item"><div class="progress-item-header"><span>Trial Conversions</span><strong>61%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="61%"></div></div></div>
+              <div class="progress-item"><div class="progress-item-header"><span>Team Seat Usage</span><strong>84%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="84%"></div></div></div>
+              <div class="progress-item"><div class="progress-item-header"><span>Admin Coverage</span><strong>92%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="92%"></div></div></div>
+              <div class="mt-6 space-y-3">
+                <div class="surface-card">
+                  <div class="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">Needs attention</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">17 accounts have elevated permission changes pending approval from a workspace admin.</div>
+                </div>
+                <div class="surface-card">
+                  <div class="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">Invite trend</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Invite acceptance improved after moving onboarding reminders to day 2 and day 5.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-4 grid gap-3 xl:grid-cols-12">
+        <div class="animate-in opacity-0 xl:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Admins On Duty</h5></div>
+            <div class="content-card-body">
+              <div class="team-member"><div class="team-avatar" style="background:linear-gradient(135deg,#60a5fa,#3b82f6);">MC</div><div class="team-info"><strong>Mike Chen</strong><span>Platform Admin</span></div><div class="online-dot"></div></div>
+              <div class="team-member"><div class="team-avatar" style="background:linear-gradient(135deg,#f472b6,#ec4899);">SJ</div><div class="team-info"><strong>Sarah Johnson</strong><span>Growth Admin</span></div><div class="online-dot"></div></div>
+              <div class="team-member"><div class="team-avatar" style="background:linear-gradient(135deg,#34d399,#10b981);">ED</div><div class="team-info"><strong>Emily Davis</strong><span>Ops Manager</span></div><div class="offline-dot"></div></div>
+              <div class="team-member"><div class="team-avatar" style="background:linear-gradient(135deg,#a78bfa,#7c3aed);">JN</div><div class="team-info"><strong>Jason Noor</strong><span>Security Lead</span></div><div class="online-dot"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 xl:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Pending Invitations</h5><a href="#" class="text-[13px] font-semibold text-accent">Resend All</a></div>
+            <div class="content-card-body">
+              <div class="space-y-3">
+                <div class="surface-card">
+                  <div class="flex items-start justify-between gap-3"><div><div class="font-semibold">Nadia Patel</div><div class="mt-1 text-xs text-muted">Product Design</div></div><span class="status-badge pending">Pending</span></div>
+                  <div class="mt-3 text-[13px] text-muted">Invite expires in 18 hours.</div>
+                </div>
+                <div class="surface-card">
+                  <div class="flex items-start justify-between gap-3"><div><div class="font-semibold">Victor Ramos</div><div class="mt-1 text-xs text-muted">Partnerships</div></div><span class="status-badge pending">Pending</span></div>
+                  <div class="mt-3 text-[13px] text-muted">Not opened yet, last reminder sent today.</div>
+                </div>
+                <div class="surface-card">
+                  <div class="flex items-start justify-between gap-3"><div><div class="font-semibold">Helen Zhao</div><div class="mt-1 text-xs text-muted">Customer Success</div></div><span class="status-badge pending">Pending</span></div>
+                  <div class="mt-3 text-[13px] text-muted">Requested admin approval for billing access.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 xl:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Permission Matrix</h5></div>
+            <div class="content-card-body">
+              <div class="space-y-3">
+                <div class="surface-card">
+                  <div class="flex items-center justify-between"><span class="text-[13px] font-medium">Workspace Owners</span><span class="text-[13px] font-semibold text-text">14</span></div>
+                  <div class="mt-2 text-xs text-muted">Full billing, security, and automation controls.</div>
+                </div>
+                <div class="surface-card">
+                  <div class="flex items-center justify-between"><span class="text-[13px] font-medium">Managers</span><span class="text-[13px] font-semibold text-text">48</span></div>
+                  <div class="mt-2 text-xs text-muted">Can manage teams, exports, and campaign settings.</div>
+                </div>
+                <div class="surface-card">
+                  <div class="flex items-center justify-between"><span class="text-[13px] font-medium">Contributors</span><span class="text-[13px] font-semibold text-text">186</span></div>
+                  <div class="mt-2 text-xs text-muted">Limited to content updates and assigned segments.</div>
+                </div>
+                <div class="surface-card">
+                  <div class="flex items-center justify-between"><span class="text-[13px] font-medium">Guests</span><span class="text-[13px] font-semibold text-text">22</span></div>
+                  <div class="mt-2 text-xs text-muted">Read-only access to reports and shared dashboards.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

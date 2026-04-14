@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Account Settings</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Account Settings</div>
+            <h2>Manage your personal security, identity, and preferences</h2>
+            <p>Separate from workspace-wide settings, this page is focused on the signed-in user: profile info, password policies, sessions, alert preferences, and connected methods.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="./profile.html" class="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-semibold text-slate-950"><span class="icon" data-icon="user"></span>View Profile</a>
+            <button class="inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white backdrop-blur-sm"><span class="icon" data-icon="shield"></span>Security Review</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-4 grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="shield"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;">Strong</span></div><div class="stat-card-value">92%</div><div class="stat-card-label">Security Score</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0891b2;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#0891b2;"><span class="icon" data-icon="key-round"></span></div><span class="stat-card-badge" style="background:rgba(6,182,212,0.1);color:#0891b2;">Enabled</span></div><div class="stat-card-value">MFA</div><div class="stat-card-label">Two-factor Auth</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#d97706;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="calendar-days"></span></div><span class="stat-card-badge" style="background:rgba(245,158,11,0.12);color:#d97706;">Recent</span></div><div class="stat-card-value">Apr 14</div><div class="stat-card-label">Last Password Change</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#7c3aed;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(124,58,237,0.12);color:#7c3aed;"><span class="icon" data-icon="bell"></span></div><span class="stat-card-badge" style="background:rgba(124,58,237,0.12);color:#7c3aed;">Custom</span></div><div class="stat-card-value">7</div><div class="stat-card-label">Notification Rules</div></div></div>
+      </section>
+
+      <section class="mb-4 grid gap-3 xl:grid-cols-12">
+        <div class="animate-in opacity-0 xl:col-span-7">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Personal Information</h5><a href="#" class="text-[13px] font-semibold text-accent">Save Changes</a></div>
+            <div class="content-card-body">
+              <div class="grid gap-4 md:grid-cols-2">
+                <div>
+                  <label class="panel-label">Full Name</label>
+                  <input class="panel-input" type="text" value="Minhaj Rahman">
+                </div>
+                <div>
+                  <label class="panel-label">Display Name</label>
+                  <input class="panel-input" type="text" value="Minhaj">
+                </div>
+                <div>
+                  <label class="panel-label">Email Address</label>
+                  <input class="panel-input" type="email" value="minhaje@winner.io">
+                </div>
+                <div>
+                  <label class="panel-label">Phone Number</label>
+                  <input class="panel-input" type="text" value="+880 1712 445566">
+                </div>
+                <div>
+                  <label class="panel-label">Timezone</label>
+                  <select class="panel-select"><option>UTC +06:00 Dhaka</option><option>UTC +00:00 London</option><option>UTC -05:00 New York</option></select>
+                </div>
+                <div>
+                  <label class="panel-label">Language</label>
+                  <select class="panel-select"><option>English</option><option>Spanish</option><option>French</option></select>
+                </div>
+                <div class="md:col-span-2">
+                  <label class="panel-label">Short Bio</label>
+                  <textarea class="panel-textarea">I oversee template polish, release QA, and admin workflow consistency across the Winner TAM product workspace.</textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 xl:col-span-5">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Security Controls</h5></div>
+            <div class="content-card-body">
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="shield"></span><span>Two-factor Authentication</span></div><div class="toggle-switch active" role="switch" aria-label="Two-factor Authentication"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="key-round"></span><span>Recovery Codes Generated</span></div><div class="toggle-switch active" role="switch" aria-label="Recovery Codes Generated"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="lock-keyhole"></span><span>Require password for billing actions</span></div><div class="toggle-switch active" role="switch" aria-label="Require password for billing actions"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="bell"></span><span>Send new-login alerts</span></div><div class="toggle-switch active" role="switch" aria-label="Send new-login alerts"></div></div>
+              <div class="mt-6 space-y-3">
+                <div class="surface-card">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Last successful login</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">Apr 14, 2026 at 10:41 AM from Dhaka, Bangladesh.</div>
+                </div>
+                <div class="surface-card">
+                  <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Recovery email</div>
+                  <div class="mt-2 text-[13px] leading-6 text-text">alerts@winner.io is set as the fallback identity confirmation address.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-4 grid gap-3 xl:grid-cols-12">
+        <div class="animate-in opacity-0 xl:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Password Update</h5></div>
+            <div class="content-card-body space-y-4">
+              <div>
+                <label class="panel-label">Current Password</label>
+                <input class="panel-input" type="password" value="************">
+              </div>
+              <div>
+                <label class="panel-label">New Password</label>
+                <input class="panel-input" type="password" value="************">
+              </div>
+              <div>
+                <label class="panel-label">Confirm New Password</label>
+                <input class="panel-input" type="password" value="************">
+              </div>
+              <button class="w-full rounded-lg bg-accent px-4 py-3 text-sm font-semibold text-white">Update Password</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 xl:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Notification Preferences</h5></div>
+            <div class="content-card-body">
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="mail"></span><span>Email summaries</span></div><div class="toggle-switch active" role="switch" aria-label="Email summaries"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="bell"></span><span>Critical alerts</span></div><div class="toggle-switch active" role="switch" aria-label="Critical alerts"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="users"></span><span>Team mentions</span></div><div class="toggle-switch active" role="switch" aria-label="Team mentions"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="file-text"></span><span>Billing reminders</span></div><div class="toggle-switch" role="switch" aria-label="Billing reminders"></div></div>
+              <div class="settings-row"><div class="settings-row-label"><span class="icon settings-icon" data-icon="calendar-days"></span><span>Calendar digests</span></div><div class="toggle-switch active" role="switch" aria-label="Calendar digests"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 xl:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Connected Methods</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Password Login</span><span class="status-badge success">Enabled</span></div><div class="mt-2 text-xs text-muted">Primary authentication method.</div></div>
+              <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Google SSO</span><span class="status-badge success">Linked</span></div><div class="mt-2 text-xs text-muted">Signed in last used 2 days ago.</div></div>
+              <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">GitHub</span><span class="status-badge pending">Optional</span></div><div class="mt-2 text-xs text-muted">Available for developer-side workflow access.</div></div>
+              <div class="surface-card"><div class="flex items-center justify-between"><span class="text-[13px] font-medium">Backup Codes</span><span class="status-badge success">Stored</span></div><div class="mt-2 text-xs text-muted">Regenerate after the next password rotation.</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="animate-in opacity-0">
+        <div class="content-card">
+          <div class="content-card-header"><h5>Active Sessions</h5><a href="#" class="text-[13px] font-semibold text-accent">Sign Out Other Devices</a></div>
+          <div class="content-card-body p-0">
+            <div class="overflow-x-auto">
+              <table class="data-table">
+                <thead><tr><th>Device</th><th>Location</th><th>Last Active</th><th>Method</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td class="font-semibold">MacBook Pro · Chrome</td><td>Dhaka, Bangladesh</td><td>Now</td><td>Password + MFA</td><td><span class="status-badge success">Current</span></td></tr>
+                  <tr><td class="font-semibold">iPhone 15 · Safari</td><td>Dhaka, Bangladesh</td><td>Today, 08:12</td><td>Google SSO</td><td><span class="status-badge pending">Recent</span></td></tr>
+                  <tr><td class="font-semibold">Windows Desktop · Edge</td><td>Remote Office</td><td>Yesterday, 07:41</td><td>Password + MFA</td><td><span class="status-badge pending">Review</span></td></tr>
+                  <tr><td class="font-semibold">Unknown Browser</td><td>London, UK</td><td>Apr 08, 09:14</td><td>Password</td><td><span class="status-badge failed">Revoked</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>

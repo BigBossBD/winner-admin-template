@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winner TAM Calendar</title>
+  <link rel="stylesheet" href="/resources/css/app.css">
+</head>
+<body>
+  <div data-app-shell></div>
+
+  <div class="main-wrap" id="mainWrap">
+    <main class="main-content space-y-4" role="main">
+      <section class="welcome-banner animate-in opacity-0">
+        <div class="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <div class="mb-3 inline-flex rounded-full bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.24em] text-white/90">Team Planning</div>
+            <h2>April schedule across launches, standups, and customer moments</h2>
+            <p>Track the month view, keep agenda density under control, and stay aligned on the meetings that actually move work forward.</p>
+          </div>
+          <div class="grid gap-3 sm:grid-cols-2 lg:min-w-[360px]">
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">This Week</div>
+              <div class="mt-1 font-heading text-2xl font-bold">14 sessions</div>
+              <div class="text-xs text-white/75">6 planning blocks, 4 client touchpoints</div>
+            </div>
+            <div class="rounded-lg border border-white/15 bg-white/10 px-4 py-3 backdrop-blur-sm">
+              <div class="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/75">Open Capacity</div>
+              <div class="mt-1 font-heading text-2xl font-bold">18 hrs</div>
+              <div class="text-xs text-white/75">Room for design review and QA syncs</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#0d9488;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(13,148,136,0.1);color:#0d9488;"><span class="icon" data-icon="calendar-days"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon text-[9px]" data-icon="arrow-up"></span> 6 more</span></div><div class="stat-card-value">18</div><div class="stat-card-label">Scheduled Today</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#06b6d4;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(6,182,212,0.1);color:#06b6d4;"><span class="icon" data-icon="clock-3"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon text-[9px]" data-icon="arrow-up"></span> 82%</span></div><div class="stat-card-value">5h 40m</div><div class="stat-card-label">Focus Time Protected</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#f59e0b;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(245,158,11,0.1);color:#d97706;"><span class="icon" data-icon="users"></span></div><span class="stat-card-badge" style="background:rgba(245,158,11,0.12);color:#d97706;">9 pending</span></div><div class="stat-card-value">42</div><div class="stat-card-label">RSVP Responses</div></div></div>
+        <div class="animate-in opacity-0"><div class="stat-card" style="--card-accent:#8b5cf6;"><div class="stat-card-header"><div class="stat-card-icon" style="background:rgba(139,92,246,0.1);color:#7c3aed;"><span class="icon" data-icon="badge-check"></span></div><span class="stat-card-badge" style="background:rgba(34,197,94,0.1);color:#16a34a;"><span class="icon text-[9px]" data-icon="arrow-up"></span> 3 approved</span></div><div class="stat-card-value">7</div><div class="stat-card-label">Launch Milestones</div></div></div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-8">
+          <div class="content-card">
+            <div class="content-card-header">
+              <div>
+                <h5>April 2026</h5>
+                <div class="mt-1 text-[12px] text-muted">Campaign launches, internal reviews, billing locks, and customer-facing moments.</div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button class="topbar-btn h-9 w-9 rounded-lg border text-[15px]" style="border-color:var(--border);background:var(--bg-card);"><span class="icon" data-icon="arrow-left"></span></button>
+                <button class="topbar-btn h-9 w-9 rounded-lg border text-[15px]" style="border-color:var(--border);background:var(--bg-card);"><span class="icon" data-icon="chevron-right"></span></button>
+                <button class="rounded-lg bg-accent px-3.5 py-2 text-[12px] font-semibold text-white">Today</button>
+              </div>
+            </div>
+            <div class="content-card-body">
+              <div class="overflow-x-auto">
+                <div class="min-w-[860px]">
+                  <div class="calendar-grid mb-3">
+                    <div class="calendar-weekday">Sun</div>
+                    <div class="calendar-weekday">Mon</div>
+                    <div class="calendar-weekday">Tue</div>
+                    <div class="calendar-weekday">Wed</div>
+                    <div class="calendar-weekday">Thu</div>
+                    <div class="calendar-weekday">Fri</div>
+                    <div class="calendar-weekday">Sat</div>
+                  </div>
+
+                  <div class="calendar-grid">
+                    <div class="calendar-day calendar-day-muted">
+                      <div class="calendar-day-label"><span class="calendar-day-number">29</span><span class="calendar-day-meta">Mar</span></div>
+                      <div class="calendar-event warning">Quarterly close</div>
+                      <div class="calendar-more">Archive window</div>
+                    </div>
+                    <div class="calendar-day calendar-day-muted">
+                      <div class="calendar-day-label"><span class="calendar-day-number">30</span><span class="calendar-day-meta">Mar</span></div>
+                      <div class="calendar-event info">Content freeze</div>
+                      <div class="calendar-more">2 approvals due</div>
+                    </div>
+                    <div class="calendar-day calendar-day-muted">
+                      <div class="calendar-day-label"><span class="calendar-day-number">31</span><span class="calendar-day-meta">Mar</span></div>
+                      <div class="calendar-more">Quiet work blocks</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">1</span><span class="calendar-day-meta">Wed</span></div>
+                      <div class="calendar-event accent">Campaign kickoff</div>
+                      <div class="calendar-more">15:00 stakeholder recap</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">2</span><span class="calendar-day-meta">Thu</span></div>
+                      <div class="calendar-event info">Ops sync</div>
+                      <div class="calendar-more">Room A reserved</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">3</span><span class="calendar-day-meta">Fri</span></div>
+                      <div class="calendar-event warning">Partner review</div>
+                      <div class="calendar-more">+1 follow-up</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">4</span><span class="calendar-day-meta">Sat</span></div>
+                      <div class="calendar-more">No scheduled sessions</div>
+                    </div>
+
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">5</span><span class="calendar-day-meta">Sun</span></div>
+                      <div class="calendar-more">Deep work window</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">6</span><span class="calendar-day-meta">Mon</span></div>
+                      <div class="calendar-event accent">Roadmap review</div>
+                      <div class="calendar-more">10 attendees confirmed</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">7</span><span class="calendar-day-meta">Tue</span></div>
+                      <div class="calendar-event accent">Sprint planning</div>
+                      <div class="calendar-more">Priority handoff</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">8</span><span class="calendar-day-meta">Wed</span></div>
+                      <div class="calendar-more">Creator outreach blocks</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">9</span><span class="calendar-day-meta">Thu</span></div>
+                      <div class="calendar-event pink">Board prep</div>
+                      <div class="calendar-more">Deck finalization</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">10</span><span class="calendar-day-meta">Fri</span></div>
+                      <div class="calendar-event warning">Finance close</div>
+                      <div class="calendar-more">Slack reminders queued</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">11</span><span class="calendar-day-meta">Sat</span></div>
+                      <div class="calendar-more">Async review only</div>
+                    </div>
+
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">12</span><span class="calendar-day-meta">Sun</span></div>
+                      <div class="calendar-more">Quiet morning holds</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">13</span><span class="calendar-day-meta">Mon</span></div>
+                      <div class="calendar-event info">Design critique</div>
+                      <div class="calendar-more">12 attendees</div>
+                    </div>
+                    <div class="calendar-day calendar-day-today">
+                      <div class="calendar-day-label"><span class="calendar-day-number">14</span><span class="calendar-day-meta">Today</span></div>
+                      <div class="calendar-event accent">09:30 Product sync</div>
+                      <div class="calendar-event info">15:00 Team review</div>
+                      <div class="calendar-more">+2 follow-ups</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">15</span><span class="calendar-day-meta">Wed</span></div>
+                      <div class="calendar-event success">Demo dry run</div>
+                      <div class="calendar-more">Studio 2 booked</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">16</span><span class="calendar-day-meta">Thu</span></div>
+                      <div class="calendar-more">Focus blocks open</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">17</span><span class="calendar-day-meta">Fri</span></div>
+                      <div class="calendar-event info">Customer webinar</div>
+                      <div class="calendar-more">Moderator assigned</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">18</span><span class="calendar-day-meta">Sat</span></div>
+                      <div class="calendar-more">No live events</div>
+                    </div>
+
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">19</span><span class="calendar-day-meta">Sun</span></div>
+                      <div class="calendar-more">Editorial planning</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">20</span><span class="calendar-day-meta">Mon</span></div>
+                      <div class="calendar-event accent">Lead pipeline review</div>
+                      <div class="calendar-more">Sales + marketing joint session</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">21</span><span class="calendar-day-meta">Tue</span></div>
+                      <div class="calendar-event success">Release candidate</div>
+                      <div class="calendar-more">QA sign-off at 17:00</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">22</span><span class="calendar-day-meta">Wed</span></div>
+                      <div class="calendar-event warning">Billing lock</div>
+                      <div class="calendar-more">Freeze starts 18:00</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">23</span><span class="calendar-day-meta">Thu</span></div>
+                      <div class="calendar-more">Maker time reserved</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">24</span><span class="calendar-day-meta">Fri</span></div>
+                      <div class="calendar-event pink">Town hall</div>
+                      <div class="calendar-more">Recording team on standby</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">25</span><span class="calendar-day-meta">Sat</span></div>
+                      <div class="calendar-more">No live events</div>
+                    </div>
+
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">26</span><span class="calendar-day-meta">Sun</span></div>
+                      <div class="calendar-more">Backlog cleanup</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">27</span><span class="calendar-day-meta">Mon</span></div>
+                      <div class="calendar-event info">Research playback</div>
+                      <div class="calendar-more">Insights board update</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">28</span><span class="calendar-day-meta">Tue</span></div>
+                      <div class="calendar-event accent">SEO sprint</div>
+                      <div class="calendar-more">Content owners aligned</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">29</span><span class="calendar-day-meta">Wed</span></div>
+                      <div class="calendar-more">Focus blocks open</div>
+                    </div>
+                    <div class="calendar-day">
+                      <div class="calendar-day-label"><span class="calendar-day-number">30</span><span class="calendar-day-meta">Thu</span></div>
+                      <div class="calendar-event success">Launch handoff</div>
+                      <div class="calendar-more">Final checklist signed</div>
+                    </div>
+                    <div class="calendar-day calendar-day-muted">
+                      <div class="calendar-day-label"><span class="calendar-day-number">1</span><span class="calendar-day-meta">May</span></div>
+                      <div class="calendar-event warning">Q2 wrap</div>
+                      <div class="calendar-more">Metrics snapshot due</div>
+                    </div>
+                    <div class="calendar-day calendar-day-muted">
+                      <div class="calendar-day-label"><span class="calendar-day-number">2</span><span class="calendar-day-meta">May</span></div>
+                      <div class="calendar-more">Buffer day</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 lg:col-span-4">
+          <div class="space-y-3">
+            <div class="content-card">
+              <div class="content-card-header"><h5>Upcoming Agenda</h5><a href="#" class="text-[13px] font-semibold text-accent">Export ICS</a></div>
+              <div class="content-card-body space-y-3">
+                <div class="surface-card">
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Today · 09:30</div>
+                      <div class="mt-2 text-[15px] font-semibold">Product Sync</div>
+                    </div>
+                    <span class="status-badge success">Ready</span>
+                  </div>
+                  <p class="mt-3 text-[13px] leading-6 text-muted">Roadmap alignment with product, growth, and support leads.</p>
+                </div>
+                <div class="surface-card">
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Today · 15:00</div>
+                      <div class="mt-2 text-[15px] font-semibold">Team Review</div>
+                    </div>
+                    <span class="status-badge pending">2 RSVPs</span>
+                  </div>
+                  <p class="mt-3 text-[13px] leading-6 text-muted">Cross-functional review of launch blockers and dependency risks.</p>
+                </div>
+                <div class="surface-card">
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Apr 15 · 11:00</div>
+                      <div class="mt-2 text-[15px] font-semibold">Demo Dry Run</div>
+                    </div>
+                    <span class="status-badge success">Studio 2</span>
+                  </div>
+                  <p class="mt-3 text-[13px] leading-6 text-muted">Presenter rehearsal with QA notes and recording setup checks.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="content-card">
+              <div class="content-card-header"><h5>Team Availability</h5></div>
+              <div class="content-card-body">
+                <div class="mb-5 space-y-4">
+                  <div class="progress-item"><div class="progress-item-header"><span>Product Team</span><strong>84%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="84%"></div></div></div>
+                  <div class="progress-item"><div class="progress-item-header"><span>Design Team</span><strong>68%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="68%"></div></div></div>
+                  <div class="progress-item"><div class="progress-item-header"><span>Growth Team</span><strong>76%</strong></div><div class="progress-bar-custom"><div class="progress-fill w-0" data-width="76%"></div></div></div>
+                </div>
+                <div class="team-member">
+                  <div class="team-avatar" style="background:linear-gradient(135deg,#f472b6,#ec4899);">SJ</div>
+                  <div class="team-info"><strong>Sarah Johnson</strong><span>Booked for design critique and town hall</span></div>
+                  <span class="online-dot"></span>
+                </div>
+                <div class="team-member">
+                  <div class="team-avatar" style="background:linear-gradient(135deg,#60a5fa,#3b82f6);">MC</div>
+                  <div class="team-info"><strong>Mike Chen</strong><span>Available after 13:00 today</span></div>
+                  <span class="online-dot"></span>
+                </div>
+                <div class="team-member">
+                  <div class="team-avatar" style="background:linear-gradient(135deg,#fbbf24,#f59e0b);">NA</div>
+                  <div class="team-info"><strong>Nadia Akter</strong><span>Out for client travel on Apr 17</span></div>
+                  <span class="offline-dot"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid gap-3 lg:grid-cols-12">
+        <div class="animate-in opacity-0 lg:col-span-8">
+          <div class="content-card">
+            <div class="content-card-header"><h5>Coordination Schedule</h5><a href="#" class="text-[13px] font-semibold text-accent">Open Shared Calendar</a></div>
+            <div class="content-card-body p-0">
+              <div class="overflow-x-auto">
+                <table class="data-table">
+                  <thead><tr><th>Event</th><th>Owner</th><th>Location</th><th>Attendees</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td class="font-semibold">Product Sync</td><td>Minhaj Uddin</td><td>Boardroom A</td><td>8 confirmed</td><td><span class="status-badge success">Locked</span></td></tr>
+                    <tr><td class="font-semibold">Team Review</td><td>Sarah Johnson</td><td>Remote + HQ</td><td>12 invited</td><td><span class="status-badge pending">RSVP Pending</span></td></tr>
+                    <tr><td class="font-semibold">Demo Dry Run</td><td>Mike Chen</td><td>Studio 2</td><td>6 confirmed</td><td><span class="status-badge success">Prepared</span></td></tr>
+                    <tr><td class="font-semibold">Customer Webinar</td><td>Nadia Akter</td><td>Webinar Room</td><td>184 registered</td><td><span class="status-badge success">Promoted</span></td></tr>
+                    <tr><td class="font-semibold">Town Hall</td><td>Operations Team</td><td>All Hands Hall</td><td>54 invited</td><td><span class="status-badge pending">Agenda Review</span></td></tr>
+                    <tr><td class="font-semibold">Launch Handoff</td><td>Delivery Squad</td><td>Command Center</td><td>11 confirmed</td><td><span class="status-badge success">Approved</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="animate-in opacity-0 lg:col-span-4">
+          <div class="content-card h-full">
+            <div class="content-card-header"><h5>Planning Notes</h5></div>
+            <div class="content-card-body space-y-3">
+              <div class="surface-card">
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Room Capacity</div>
+                    <div class="mt-2 text-[15px] font-semibold">Boardroom A is at 92%</div>
+                  </div>
+                  <span class="icon" data-icon="circle-alert" style="color:#d97706;"></span>
+                </div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Shift one Friday session to Studio 1 to avoid overlap with the finance close.</p>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Suggested Hold</div>
+                <div class="mt-2 text-[15px] font-semibold">Reserve Apr 23 for quiet execution</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">The release candidate and billing lock happen back-to-back. Leaving that day lighter will reduce coordination churn.</p>
+              </div>
+              <div class="surface-card">
+                <div class="text-[11px] uppercase tracking-[0.16em] text-muted">Reminder</div>
+                <div class="mt-2 text-[15px] font-semibold">Send webinar rehearsal pack</div>
+                <p class="mt-3 text-[13px] leading-6 text-muted">Final speaker deck, moderation order, and fallback links should go out before Apr 16.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer" data-shell-footer></footer>
+  </div>
+
+  <div data-shell-offcanvas></div>
+
+  <script type="module" src="/resources/js/app.js"></script>
+</body>
+</html>
