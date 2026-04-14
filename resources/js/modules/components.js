@@ -61,17 +61,54 @@ const getSelectedOptions = (root) => {
   });
 };
 
+const syncMultiselectDropdownLayout = (root) => {
+  if (!(root instanceof HTMLElement)) {
+    return;
+  }
+
+  const trigger = root.querySelector('[data-multiselect-trigger]');
+  const dropdown = root.querySelector('[data-multiselect-dropdown]');
+
+  if (!(trigger instanceof HTMLElement) || !(dropdown instanceof HTMLElement)) {
+    return;
+  }
+
+  root.classList.remove('open-upwards');
+  dropdown.style.removeProperty('--multi-select-dropdown-max-height');
+
+  if (window.matchMedia('(max-width: 767.98px)').matches) {
+    return;
+  }
+
+  const viewportPadding = 16;
+  const triggerRect = trigger.getBoundingClientRect();
+  const spaceBelow = window.innerHeight - triggerRect.bottom - viewportPadding;
+  const spaceAbove = triggerRect.top - viewportPadding;
+  const preferredHeight = Math.min(dropdown.scrollHeight || 0, 416);
+  const shouldOpenUpwards = spaceBelow < preferredHeight && spaceAbove > spaceBelow && spaceAbove > 180;
+  const availableSpace = shouldOpenUpwards ? spaceAbove : spaceBelow;
+  const maxHeight = Math.min(Math.max(availableSpace, 180), 416);
+
+  root.classList.toggle('open-upwards', shouldOpenUpwards);
+  dropdown.style.setProperty('--multi-select-dropdown-max-height', `${maxHeight}px`);
+};
+
 const closeMultiselect = (root) => {
   if (!(root instanceof HTMLElement)) {
     return;
   }
 
   const trigger = root.querySelector('[data-multiselect-trigger]');
+  const dropdown = root.querySelector('[data-multiselect-dropdown]');
 
-  root.classList.remove('open');
+  root.classList.remove('open', 'open-upwards');
 
   if (trigger instanceof HTMLElement) {
     trigger.setAttribute('aria-expanded', 'false');
+  }
+
+  if (dropdown instanceof HTMLElement) {
+    dropdown.style.removeProperty('--multi-select-dropdown-max-height');
   }
 };
 
@@ -93,6 +130,8 @@ const openMultiselect = (root) => {
   if (trigger instanceof HTMLElement) {
     trigger.setAttribute('aria-expanded', 'true');
   }
+
+  syncMultiselectDropdownLayout(root);
 };
 
 const syncMultiselect = (root) => {
@@ -620,6 +659,12 @@ const bindEvents = () => {
   window.addEventListener('resize', () => {
     accordionGroups.forEach((group) => {
       syncAccordionGroup(group);
+    });
+
+    multiselectRoots.forEach((root) => {
+      if (root.classList.contains('open')) {
+        syncMultiselectDropdownLayout(root);
+      }
     });
   });
 };

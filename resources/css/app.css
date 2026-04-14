@@ -78,6 +78,7 @@
 
   html {
     scroll-behavior: smooth;
+    overflow-x: clip;
   }
 
   body {
@@ -653,7 +654,7 @@
   }
 
   .content-card-header {
-    @apply flex items-center justify-between px-[22px] py-[18px];
+    @apply flex flex-wrap items-start justify-between gap-3 px-[22px] py-[18px];
     border-bottom: 1px solid var(--border);
   }
 
@@ -810,7 +811,9 @@
 
   .offcanvas-panel {
     @apply fixed bottom-0 right-0 top-0 z-[1060] flex flex-col;
-    width: 340px;
+    width: min(340px, 100vw);
+    max-width: 100vw;
+    overflow-x: hidden;
     background: var(--bg-offcanvas);
     box-shadow: -5px 0 30px rgba(0, 0, 0, 0.15);
     transform: translateX(100%);
@@ -908,6 +911,7 @@
 
   .offcanvas-body {
     @apply flex-1 overflow-y-auto px-[22px] py-5;
+    min-width: 0;
   }
 
   .settings-section {
@@ -924,10 +928,13 @@
 
   .settings-row {
     @apply flex items-center justify-between py-2.5;
+    gap: 12px;
+    min-width: 0;
   }
 
   .settings-row-label {
     @apply flex items-center gap-2.5;
+    min-width: 0;
   }
 
   .settings-row-label .settings-icon {
@@ -1127,21 +1134,38 @@
   }
 
   .multi-select-dropdown {
-    @apply absolute left-0 right-0 mt-2 rounded-lg border;
+    @apply absolute left-0 right-0 rounded-lg border;
     top: 100%;
+    margin-top: 8px;
     z-index: 30;
+    display: flex;
+    flex-direction: column;
+    max-height: var(--multi-select-dropdown-max-height, min(26rem, calc(100vh - 160px)));
+    overflow: hidden;
     border-color: var(--border);
     background: var(--bg-card);
     box-shadow: var(--shadow-lg);
     opacity: 0;
     pointer-events: none;
     transform: translateY(8px);
-    transition: opacity var(--transition), transform var(--transition);
+    transition: opacity var(--transition), transform var(--transition), max-height var(--transition);
   }
 
   .multi-select.open .multi-select-dropdown {
     opacity: 1;
     pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .multi-select.open-upwards .multi-select-dropdown {
+    top: auto;
+    bottom: 100%;
+    margin-top: 0;
+    margin-bottom: 8px;
+    transform: translateY(-8px);
+  }
+
+  .multi-select.open.open-upwards .multi-select-dropdown {
     transform: translateY(0);
   }
 
@@ -1156,7 +1180,9 @@
   }
 
   .multi-select-options {
-    @apply max-h-72 overflow-y-auto p-2;
+    @apply overflow-y-auto p-2;
+    flex: 1 1 auto;
+    min-height: 0;
   }
 
   .multi-select-option {
@@ -2205,6 +2231,14 @@
     padding: 16px;
   }
 
+  .content-card-header {
+    padding: 16px 18px;
+  }
+
+  .content-card-body {
+    padding: 18px;
+  }
+
   .welcome-banner {
     padding: 20px;
   }
@@ -2217,6 +2251,71 @@
     font-size: 22px;
   }
 
+  .data-table {
+    min-width: 620px;
+  }
+
+  .data-table th,
+  .data-table td {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .multi-select-trigger {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+    row-gap: 4px;
+  }
+
+  .multi-select-label {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+
+  .multi-select-meta {
+    grid-column: 1;
+  }
+
+  .multi-select-chevron {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+  }
+
+  .multi-select-dropdown {
+    position: static;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    margin-top: 12px;
+    margin-bottom: 0;
+    max-height: 0;
+    box-shadow: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .multi-select.open .multi-select-dropdown {
+    max-height: min(26rem, 60vh);
+  }
+
+  .multi-select.open-upwards .multi-select-dropdown,
+  .multi-select.open.open-upwards .multi-select-dropdown {
+    transform: none;
+  }
+
+  .multi-select-options {
+    max-height: min(18rem, 46vh);
+  }
+
+  .editor-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
   .dropdown-menu-custom {
     position: fixed;
     top: var(--topbar-height);
@@ -2226,7 +2325,7 @@
   }
 
   .offcanvas-panel {
-    width: 100%;
+    width: 100vw;
   }
 
   .toast-viewport {
